@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 273,
- "publishedAt": "2026-11-29T19:22:07.361Z",
+ "revision": 274,
+ "publishedAt": "2026-11-29T20:49:05.357Z",
  "locale": "tr-TR",
  "sources": [
   {
@@ -27047,7 +27047,7 @@
    "author": "Notebookcheck",
    "network": "web",
    "title": "Rockstar: Hikâye modunda mikro ödeme yok, üretken yapay zekâ yok",
-   "summary": "Rockstar, GTA VI'ın tek oyunculu modunda mikro ödeme bulunmadığını ve oyunun yapımında üretken yapay zekâ kullanılmadığını doğruladı. Online modun nasıl olacağı ise henüz açıklanmadı.",
+   "summary": "Rockstar, GTA VI'ın tek oyunculu modunda mikro ödeme bulunmadığını ve oyunun yapımında üretken yapay zekâ kullanılmadığını doğruladı. Online modun nasıl olacağı ise henüz açıklanmadı. 29 Kasım’da Take-Two CEO’su da GTA 6’nın hiç üretken yapay zekâ kullanılmadan yapıldığını söyledi.",
    "category": "Haber",
    "tags": [
     "mikro ödeme",
@@ -27059,7 +27059,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-19T04:25:00Z",
-   "checkedAt": "2026-11-19T04:17:22.080Z"
+   "checkedAt": "2026-11-29T20:49:05.394Z"
   },
   {
    "id": "web-gtaboom-garaj-tescil",
@@ -33940,7 +33940,7 @@
    "author": "@Dexerto",
    "network": "x",
    "title": "İlk yamadan sonra yağmur soluk mu görünüyor? Oyuncuların önerdiği PS5 ayar hilesi",
-   "summary": "Dexerto’nun aktardığına göre oyuncular, ilk yamadan sonra yağmurun soluk ve yıkanmış gibi göründüğünü söylüyor. Önerilen çözüm: oyunu kapat, PS5’te HDR’ı kapat ve çözünürlüğü 1080p’ye al, PS5’i yeniden başlat, sonra iki ayarı da eski haline getirip oyunu aç. Yanıtlarda grafiklerin hiç düşmediğini söyleyenler de var; Rockstar’dan açıklama yok.",
+   "summary": "Dexerto’nun aktardığına göre oyuncular, ilk yamadan sonra yağmurun soluk ve yıkanmış gibi göründüğünü söylüyor. Önerilen çözüm: oyunu kapat, PS5’te HDR’ı kapat ve çözünürlüğü 1080p’ye al, PS5’i yeniden başlat, sonra iki ayarı da eski haline getirip oyunu aç. Yanıtlarda grafiklerin hiç düşmediğini söyleyenler de var; Rockstar’dan açıklama yok. Türk oyuncular da grafiklerin düşürüldüğünü ve uzak çizim mesafesinin değiştiğini konuşuyor; Reddit’te bu konuda çok sayıda paylaşım var.",
    "category": "Hata",
    "tags": [
     "yama",
@@ -33958,7 +33958,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-29T15:51:42Z",
-   "checkedAt": "2026-11-29T19:22:07.361Z"
+   "checkedAt": "2026-11-29T20:49:05.394Z"
   },
   {
    "id": "x-bpthaber-pc-port-engellemeleri",
@@ -34009,6 +34009,32 @@
    "spoiler": "none",
    "postedAt": "2026-11-28T15:46:51Z",
    "checkedAt": "2026-11-29T19:22:07.361Z"
+  },
+  {
+   "id": "x-gta6newshub-5-gizli-karsilasma-kalici-stat",
+   "url": "https://x.com/GTA6NewsHub/status/2126903984757879015",
+   "author": "@GTA6NewsHub",
+   "network": "x",
+   "title": "Statları kalıcı artıran 5 gizli karşılaşma: Alien Rescue ve Circles of Hell",
+   "summary": "Paylaşıma göre GTA 6’da statları kalıcı olarak artıran beş gizli karşılaşma var: Alien Rescue can, dayanıklılık ve Odak’ı (Focus); Circles of Hell maksimum canı artırıyor, diğer üç karşılaşma da dayanıklılığı yükseltiyor. Beş karşılaşmanın başlangıç yerleri paylaşımdaki görselde. Yanıtlardaki bir hesaba göre Jason ya da Lucia’dan hangisiyle bitirirsen yalnızca o karakter güçleniyor. Doğrulanmadı.",
+   "category": "Gizli",
+   "tags": [
+    "Alien Rescue",
+    "Circles of Hell",
+    "stat",
+    "stats",
+    "can",
+    "health",
+    "dayanıklılık",
+    "stamina",
+    "Odak",
+    "Focus",
+    "gizli karşılaşma",
+    "random encounter"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-29T05:00:00Z",
+   "checkedAt": "2026-11-29T20:49:05.357Z"
   }
  ]
 }
