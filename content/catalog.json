@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 272,
- "publishedAt": "2026-11-26T20:49:42.395Z",
+ "revision": 273,
+ "publishedAt": "2026-11-29T19:22:07.361Z",
  "locale": "tr-TR",
  "sources": [
   {
@@ -29190,7 +29190,7 @@
    "author": "@GTAlphaintel",
    "network": "x",
    "title": "Polisten kurtulmanın yolları: saklan, kılık, silah ya da araç değiştir (6 yıldız hariç)",
-   "summary": "GTA 6’da polisi atlatmanın birden fazla yolu var: bir yere saklanmak, görünüşünü değiştirmek ya da silahını veya aracını değiştirmek. Ancak aranma seviyesi altı yıldıza çıktığında bu yöntemler işe yaramıyor. Not: 26 Kasım’da Türk bir hesap (@xstreamerhub), bir oyuncunun 6 yıldızdan kurtulmayı başardığını gösteren bir video paylaştı; nasıl yapıldığı açıklanmadı, doğrulanmadı.",
+   "summary": "GTA 6’da polisi atlatmanın birden fazla yolu var: bir yere saklanmak, görünüşünü değiştirmek ya da silahını veya aracını değiştirmek. Ancak aranma seviyesi altı yıldıza çıktığında bu yöntemler işe yaramıyor. Not: 26 Kasım’da Türk bir hesap (@xstreamerhub), bir oyuncunun 6 yıldızdan kurtulmayı başardığını gösteren bir video paylaştı; nasıl yapıldığı açıklanmadı, doğrulanmadı. Ayrıca yayıncı NickEh30’un o kadar çok polis öldürdüğü ve 6 yıldızdayken bile polislerin gelmeyi bıraktığı bir klip 10 milyon görüntülendi.",
    "category": "İpucu",
    "tags": [
     "polis",
@@ -29205,7 +29205,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-20T03:00:05Z",
-   "checkedAt": "2026-11-26T20:49:42.459Z"
+   "checkedAt": "2026-11-29T19:22:07.400Z"
   },
   {
    "id": "x-ign-arac-calma-evrimi",
@@ -31132,7 +31132,7 @@
    "author": "@mislead",
    "network": "x",
    "title": "İddia: Gizli bir easter egg’de kaçırılıp avlanıyorsun; hayatta kalırsan efsanevi keskin nişancı ve 20.000 $",
-   "summary": "Bir oyuncuya göre GTA 6’daki gizli bir easter egg’de karakterin kaçırılıyor ve avlanmaya başlıyor; hayatta kalmayı başarırsan efsanevi bir keskin nişancı tüfeği ve 20.000 $ kazanıyorsun. Yeri ve tetikleme şekli paylaşımda; doğrulanmadı.",
+   "summary": "Bir oyuncuya göre GTA 6’daki gizli bir easter egg’de karakterin kaçırılıyor ve avlanmaya başlıyor; hayatta kalmayı başarırsan efsanevi bir keskin nişancı tüfeği ve 20.000 $ kazanıyorsun. Yeri ve tetikleme şekli paylaşımda; doğrulanmadı. Not: 28 Kasım’da Türk bir oyuncu (@sahdavar) adaları gezerken birden zenginlerin insan avı için kaçırıldığını gösteren bir video paylaştı; video 788 binden fazla izlendi.",
    "category": "Gizli",
    "tags": [
     "kaçırılma",
@@ -31147,7 +31147,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-20T19:57:02Z",
-   "checkedAt": "2026-11-20T21:05:00.026Z"
+   "checkedAt": "2026-11-29T19:22:07.400Z"
   },
   {
    "id": "x-storypalette-manifest-canyon-anit",
@@ -33794,7 +33794,7 @@
    "author": "@yashanktwt",
    "network": "x",
    "title": "Haber: Jailbreak’li PS5’lerden alınan kopyayla GTA 6 PC’de emülasyonla çalıştırılmaya çalışılıyor; resmî PC sürümü yok",
-   "summary": "Son günlerde jailbreak’li PS5’lerden alınan oyun kopyasıyla GTA 6’yı PC’de emülasyonla çalıştırma denemeleri gündemde; paylaşımlara göre açılış görevinde, ardından açık dünyada 25-30 FPS’e ulaşıldı ve ilk mod araçları ortaya çıktı. Bu korsan bir yöntemdir ve resmî değildir; Rockstar henüz bir PC sürümü duyurmadı. Ayrıca “GTA 6 PC crack” diye dağıtılan dosyaların içinden zararlı yazılım çıktığı da raporlanıyor; bu tür dosyaları indirmeyin. Getea korsan bağlantı paylaşmaz.",
+   "summary": "Son günlerde jailbreak’li PS5’lerden alınan oyun kopyasıyla GTA 6’yı PC’de emülasyonla çalıştırma denemeleri gündemde; paylaşımlara göre açılış görevinde, ardından açık dünyada 25-30 FPS’e ulaşıldı ve ilk mod araçları ortaya çıktı. Bu korsan bir yöntemdir ve resmî değildir; Rockstar henüz bir PC sürümü duyurmadı. Ayrıca “GTA 6 PC crack” diye dağıtılan dosyaların içinden zararlı yazılım çıktığı da raporlanıyor; bu tür dosyaları indirmeyin. Dexerto’ya göre bir gayriresmî PC sürümünde en az iki oyunculu çalışan bir çok oyunculu sistem gösterildi; oyunun tarayıcıda ücretsiz oynanabildiği iddiası da viral oldu, ancak doğrulanmadı. 28 Kasım’da GitHub’daki 3.007 projenin kaldırıldığı bildirildi. Getea korsan bağlantı paylaşmaz.",
    "category": "Haber",
    "tags": [
     "PC",
@@ -33811,7 +33811,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-26T09:56:35Z",
-   "checkedAt": "2026-11-26T20:49:42.459Z"
+   "checkedAt": "2026-11-29T19:22:07.400Z"
   },
   {
    "id": "x-viral-1886-9853-sifreleri",
@@ -33868,7 +33868,7 @@
    "author": "@druc_mi",
    "network": "x",
    "title": "Oyun bitince serbest dolaşım var mı? Oyuncular tartışıyor; sona göre değişiyor olabilir",
-   "summary": "Hikâyeyi bitiren bir oyuncunun “oyun bitince serbest dolaşım yok mu?” paylaşımı 1 milyondan fazla görüntülendi. Yanıtlarda başka bir oyuncu, en kötü sonu alıp oyunu bitirdiğinde oyunun kendisini son görevden hemen öncesine döndürdüğünü ve böylece serbest dolaşıma devam edebildiğini yazdı; bazıları da bunun alınan sona göre değişebileceğini söylüyor. Doğrulanmadı; hikâyeyi bitirmeden önce ayrı bir kayıt almak iyi fikir.",
+   "summary": "Hikâyeyi bitiren bir oyuncunun “oyun bitince serbest dolaşım yok mu?” paylaşımı 1 milyondan fazla görüntülendi. Yanıtlarda başka bir oyuncu, en kötü sonu alıp oyunu bitirdiğinde oyunun kendisini son görevden hemen öncesine döndürdüğünü ve böylece serbest dolaşıma devam edebildiğini yazdı; bazıları da bunun alınan sona göre değişebileceğini söylüyor. Doğrulanmadı; hikâyeyi bitirmeden önce ayrı bir kayıt almak iyi fikir. Oyunu bitiren başka bir oyuncunun 10 milyon görüntülenen paylaşımına göre ise oyun sonunda yapacak pek bir şey kalmıyor: araba, mülk, uçak ya da tekne satın alınamıyor, borsa yok, para harcanacak bir şey yok; yalnızca rastgele NPC olaylarıyla dolu büyük bir harita kalıyor. Bu bir oyuncu görüşü.",
    "category": "Haber",
    "tags": [
     "serbest dolaşım",
@@ -33884,7 +33884,7 @@
    ],
    "spoiler": "minor",
    "postedAt": "2026-11-26T10:53:50Z",
-   "checkedAt": "2026-11-26T20:49:42.395Z"
+   "checkedAt": "2026-11-29T19:22:07.400Z"
   },
   {
    "id": "x-gusholder-bir-dakikada-banka-soygunu",
@@ -33907,6 +33907,108 @@
    "spoiler": "none",
    "postedAt": "2026-11-26T14:20:05Z",
    "checkedAt": "2026-11-26T20:49:42.395Z"
+  },
+  {
+   "id": "x-gamerant-1010-duvar-resimleri-cheetah",
+   "url": "https://x.com/GameRant/status/2126390677692899691",
+   "author": "@GameRant",
+   "network": "x",
+   "title": "Kaçırılabilir gizli ödül: Bölüm 3’te beş “1010” duvar resmini fotoğrafla, özel ’95 Grotti Cheetah ve yeni garaj kazan",
+   "summary": "GameRant’e göre GTA 6’da gizli bir çekiliş var: Bölüm 3’te beş adet 1010 duvar resminin (mural) fotoğrafını çeken oyuncular özel bir ’95 Grotti Cheetah ve yeni bir garaj kazanıyor. Bu ödül kaçırılabilir. Yanıtlardaki bir oyuncu, Snapmatic’te etkinleştirme süresinin kısa olduğunu; %50 ilerlemedeki kaydında bulamadığını ama %39’daki eski kaydında hemen bulduğunu yazdı. Duvar resimlerinin yerleri bu paylaşımda yok.",
+   "category": "Gizli",
+   "tags": [
+    "1010",
+    "duvar resmi",
+    "mural",
+    "Grotti Cheetah",
+    "araç",
+    "vehicle",
+    "garaj",
+    "garage",
+    "Bölüm 3",
+    "Chapter 3",
+    "kaçırılabilir",
+    "missable"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-27T19:00:18Z",
+   "checkedAt": "2026-11-29T19:22:07.361Z"
+  },
+  {
+   "id": "x-dexerto-yama-soluk-yagmur-ayar-hilesi",
+   "url": "https://x.com/Dexerto/status/2127067988218290217",
+   "author": "@Dexerto",
+   "network": "x",
+   "title": "İlk yamadan sonra yağmur soluk mu görünüyor? Oyuncuların önerdiği PS5 ayar hilesi",
+   "summary": "Dexerto’nun aktardığına göre oyuncular, ilk yamadan sonra yağmurun soluk ve yıkanmış gibi göründüğünü söylüyor. Önerilen çözüm: oyunu kapat, PS5’te HDR’ı kapat ve çözünürlüğü 1080p’ye al, PS5’i yeniden başlat, sonra iki ayarı da eski haline getirip oyunu aç. Yanıtlarda grafiklerin hiç düşmediğini söyleyenler de var; Rockstar’dan açıklama yok.",
+   "category": "Hata",
+   "tags": [
+    "yama",
+    "patch",
+    "grafik",
+    "graphics",
+    "yağmur",
+    "rain",
+    "HDR",
+    "PS5",
+    "çözüm",
+    "fix",
+    "ayarlar",
+    "settings"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-29T15:51:42Z",
+   "checkedAt": "2026-11-29T19:22:07.361Z"
+  },
+  {
+   "id": "x-bpthaber-pc-port-engellemeleri",
+   "url": "https://x.com/bpthaber/status/2126678938281816187",
+   "author": "@bpthaber",
+   "network": "x",
+   "title": "Haber: Gayriresmî PC sürümü girişimlerine engellemeler başladı; GitHub’da 3.007 proje kaldırıldı",
+   "summary": "BPT’nin aktardığına göre GTA 6’yı PC’de çalıştırmaya çalışan geliştiricilere yönelik engellemeler başladı: GitHub’daki 3.007 proje kaldırıldı ve Claude’un bu amaçla kullanılması kısıtlandı. Geliştiricilerin oyunu 8K’da 240 FPS çalıştırdığı da iddia ediliyor. Bu girişimler korsan ve resmî değil; Getea bağlantı paylaşmaz.",
+   "category": "Haber",
+   "tags": [
+    "PC",
+    "emülasyon",
+    "emulation",
+    "GitHub",
+    "kaldırma",
+    "takedown",
+    "korsan",
+    "piracy",
+    "resmî değil",
+    "haber"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-28T14:05:45Z",
+   "checkedAt": "2026-11-29T19:22:07.361Z"
+  },
+  {
+   "id": "x-marwanijr-42-altin-madalya-shootist",
+   "url": "https://x.com/marwanijr/status/2126704380774895638",
+   "author": "@marwanijr",
+   "network": "x",
+   "title": "42 altın madalya meydan okuması: The Shootist kupası ve nadir zombi kıyafeti; serbest nişan almayı aç",
+   "summary": "Bir oyuncuya göre 42 altın madalyalık meydan okumayı tamamlayınca The Shootist kupası ve nadir bir zombi kıyafeti açılıyor. Önerisi: bazı aşamalarda nişan ayarını Free Aim (serbest nişan) yapıp silahı kendin kontrol etmek. Yanıtlardaki bir oyuncu, silahlar yükseltilmişse ve tüm nişan yardımları kapalıysa hepsinin yaklaşık bir buçuk saatte bitirilebileceğini söylüyor.",
+   "category": "İpucu",
+   "tags": [
+    "altın madalya",
+    "gold medal",
+    "The Shootist",
+    "kupa",
+    "trophy",
+    "zombi kıyafeti",
+    "zombie outfit",
+    "Free Aim",
+    "nişan",
+    "aim",
+    "meydan okuma",
+    "challenge"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-28T15:46:51Z",
+   "checkedAt": "2026-11-29T19:22:07.361Z"
   }
  ]
 }
