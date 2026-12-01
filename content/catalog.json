@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 274,
- "publishedAt": "2026-11-29T20:49:05.357Z",
+ "revision": 275,
+ "publishedAt": "2026-12-01T20:49:41.320Z",
  "locale": "tr-TR",
  "sources": [
   {
@@ -8400,7 +8400,8 @@
     "4) South Cell Tower: diğer karaktere geçin, havuzun yanındaki asansörle çatıya çıkıp merdivene tırmanın ve patlayıcıyı koyun.",
     "5) West Cell Tower: işçiler sizi ihbar etmeden kuzeydeki inşaat alanına gidin, soldaki asansöre binin, çatıda gri kuleyi dolanıp merdivenle çıkıp patlayıcıyı koyun.",
     "6) Son patlayıcıdan sonra gerekirse çatıdaki kutudan paraşüt alıp süzülerek kaçın ve polis arama alanından çıkın.",
-    "İpuçları: En fazla üç patlayıcınız olur. Sıra serbest. İki karakteri de kullanmak daha hızlı ve ilişkiyi artırır. Batı kulede karakter değiştirmek minibüse dönüşü hızlandırır. Ödül: 1 kilit açma."
+    "İpuçları: En fazla üç patlayıcınız olur. Sıra serbest. İki karakteri de kullanmak daha hızlı ve ilişkiyi artırır. Batı kulede karakter değiştirmek minibüse dönüşü hızlandırır. Ödül: 1 kilit açma.",
+    "Topluluk bilgisi (@GTA6NewsHub, doğrulanmadı): Üç kulenin hepsini patlatırsanız The Cartel Heist’te bankaya girmek için yaklaşık 11 dakikanız oluyor."
    ],
    "sourceIds": [
     "g-gtabase-com-89cf77a1",
@@ -8413,7 +8414,7 @@
     "Xbox Series"
    ],
    "spoiler": "minor",
-   "checkedAt": "2026-11-20T02:42:58.387Z",
+   "checkedAt": "2026-12-01T20:49:41.370Z",
    "mission": "Hidden Charges",
    "order": 76,
    "bolum": 3
@@ -25061,7 +25062,7 @@
    "author": "@GTAVI_Countdown",
    "network": "x",
    "title": "GTA+ üyelerine GTA VI bonusları",
-   "summary": "GTA+ üyeleri ücretsiz eşyaların yanı sıra ek bonuslar alıyor: ’90 Annis Venturas BLVD Elegy widebody spor araba ve Crosstown bölgesinde silah dolabı bulunan bir garaj.",
+   "summary": "GTA+ üyeleri ücretsiz eşyaların yanı sıra ek bonuslar alıyor: ’90 Annis Venturas BLVD Elegy widebody spor araba ve Crosstown bölgesinde silah dolabı bulunan bir garaj. Bir oyuncunun 1 Aralık’taki hatırlatmasına göre oyunu 20 Kasım’dan önce aldıysan, ücretsiz garajı ve aracı almak için GTA+’ı Bölüm 3’e gelmeden etkinleştirmen gerekiyor.",
    "category": "Haber",
    "tags": [
     "GTAPlus",
@@ -25071,7 +25072,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-18T14:30:47Z",
-   "checkedAt": "2026-11-18T15:04:37Z"
+   "checkedAt": "2026-12-01T20:49:41.370Z"
   },
   {
    "id": "x-synthpotato-surus",
@@ -28515,7 +28516,7 @@
    "author": "@GTAVI_Countdown",
    "network": "x",
    "title": "Glitch: tam birinci şahıs modunda oynamak",
-   "summary": "Bir oyuncunun bulduğu yöntem: Ayarlar → Kontrolcü → Dokunmatik yüzey tuşunu “Kamera” yap. Sürücü koltuğuna otur, yön tuşu ↑ ile telefonu çıkar, Daire/B ile kapat ve hemen dokunmatik yüzeye art arda bas; birkaç denemede kamera birinci şahsa geçiyor. Üçüncü şahsa dönmek için kaydı yeniden yüklemen gerekiyor. (Glitch, ileride yamayla kapanabilir.)",
+   "summary": "Bir oyuncunun bulduğu yöntem: Ayarlar → Kontrolcü → Dokunmatik yüzey tuşunu “Kamera” yap. Sürücü koltuğuna otur, yön tuşu ↑ ile telefonu çıkar, Daire/B ile kapat ve hemen dokunmatik yüzeye art arda bas; birkaç denemede kamera birinci şahsa geçiyor. Üçüncü şahsa dönmek için kaydı yeniden yüklemen gerekiyor. (Glitch, ileride yamayla kapanabilir.) Son yamadan sonra paylaşılan başka bir yöntem (@gtasix_): kişisel aracınla garajlarından birine gir, orada park halindeki bir araca bin, telefonu çıkar ve garajdan sürerek çık.",
    "category": "Hile",
    "tags": [
     "birinci şahıs",
@@ -28528,7 +28529,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-19T21:28:14Z",
-   "checkedAt": "2026-11-19T21:54:20.638Z"
+   "checkedAt": "2026-12-01T20:49:41.370Z"
   },
   {
    "id": "x-updatecharts-anitta",
@@ -33794,7 +33795,7 @@
    "author": "@yashanktwt",
    "network": "x",
    "title": "Haber: Jailbreak’li PS5’lerden alınan kopyayla GTA 6 PC’de emülasyonla çalıştırılmaya çalışılıyor; resmî PC sürümü yok",
-   "summary": "Son günlerde jailbreak’li PS5’lerden alınan oyun kopyasıyla GTA 6’yı PC’de emülasyonla çalıştırma denemeleri gündemde; paylaşımlara göre açılış görevinde, ardından açık dünyada 25-30 FPS’e ulaşıldı ve ilk mod araçları ortaya çıktı. Bu korsan bir yöntemdir ve resmî değildir; Rockstar henüz bir PC sürümü duyurmadı. Ayrıca “GTA 6 PC crack” diye dağıtılan dosyaların içinden zararlı yazılım çıktığı da raporlanıyor; bu tür dosyaları indirmeyin. Dexerto’ya göre bir gayriresmî PC sürümünde en az iki oyunculu çalışan bir çok oyunculu sistem gösterildi; oyunun tarayıcıda ücretsiz oynanabildiği iddiası da viral oldu, ancak doğrulanmadı. 28 Kasım’da GitHub’daki 3.007 projenin kaldırıldığı bildirildi. Getea korsan bağlantı paylaşmaz.",
+   "summary": "Son günlerde jailbreak’li PS5’lerden alınan oyun kopyasıyla GTA 6’yı PC’de emülasyonla çalıştırma denemeleri gündemde; paylaşımlara göre açılış görevinde, ardından açık dünyada 25-30 FPS’e ulaşıldı ve ilk mod araçları ortaya çıktı. Bu korsan bir yöntemdir ve resmî değildir; Rockstar henüz bir PC sürümü duyurmadı. Ayrıca “GTA 6 PC crack” diye dağıtılan dosyaların içinden zararlı yazılım çıktığı da raporlanıyor; bu tür dosyaları indirmeyin. Dexerto’ya göre bir gayriresmî PC sürümünde en az iki oyunculu çalışan bir çok oyunculu sistem gösterildi; oyunun tarayıcıda ücretsiz oynanabildiği iddiası da viral oldu, ancak doğrulanmadı. 28 Kasım’da GitHub’daki 3.007 projenin kaldırıldığı bildirildi. Sonraki günlerde farklı gayriresmî sürümlerin RTX 2070 Super gibi orta seviye kartlarda 56-60 FPS’e çıktığı görüntüler paylaşıldı. Getea korsan bağlantı paylaşmaz.",
    "category": "Haber",
    "tags": [
     "PC",
@@ -33811,7 +33812,7 @@
    ],
    "spoiler": "none",
    "postedAt": "2026-11-26T09:56:35Z",
-   "checkedAt": "2026-11-29T19:22:07.400Z"
+   "checkedAt": "2026-12-01T20:49:41.370Z"
   },
   {
    "id": "x-viral-1886-9853-sifreleri",
@@ -34035,6 +34036,77 @@
    "spoiler": "none",
    "postedAt": "2026-11-29T05:00:00Z",
    "checkedAt": "2026-11-29T20:49:05.357Z"
+  },
+  {
+   "id": "x-thegameawards-gta6-adayliklar",
+   "url": "https://x.com/thegameawards/status/2122739039316971629",
+   "author": "@thegameawards",
+   "network": "x",
+   "title": "The Game Awards 2026: GTA VI Yılın Oyunu, En İyi Oyun Yönetimi ve En İyi Müzik dallarında aday",
+   "summary": "The Game Awards, 2026 Yılın Oyunu adaylarını açıkladı: 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem ve The Legend of Zelda: Ocarina of Time. GTA VI ayrıca En İyi Oyun Yönetimi ile En İyi Müzik ve Ses Kuşağı (Best Score & Music) dallarında da aday. SourceVI’ya göre Lucia’yı canlandıran Manni L. Perez de En İyi Performans dalında aday gösterildi.",
+   "category": "Haber",
+   "tags": [
+    "The Game Awards",
+    "TGA",
+    "Yılın Oyunu",
+    "Game of the Year",
+    "GOTY",
+    "aday",
+    "nominee",
+    "ödül",
+    "award",
+    "Manni L. Perez"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-17T17:10:00Z",
+   "checkedAt": "2026-12-01T20:49:41.320Z"
+  },
+  {
+   "id": "x-paultassi-forbes-yan-genisleme",
+   "url": "https://x.com/PaulTassi/status/2127411784264880544",
+   "author": "@PaulTassi",
+   "network": "x",
+   "title": "Forbes: GTA 6’ya yalnızca GTA Online değil, “yan” bir genişleme de gelecek",
+   "summary": "Forbes yazarı Paul Tassi’ye göre GTA 6’ya yalnızca GTA 6 Online güncellemeleri değil, “sideways” (yana doğru) diye tanımlanan bir genişleme de gelecek. Tassi, ifadenin “genişlemeler” değil “genişleme” olduğunu, bunun The Lost and Damned tarzı bölümleri kesinleştirmediğini ama GTA Online içeriğinden daha büyük içerik eklemelerine işaret ettiğini yazdı. Başka paylaşımlarda yeni oynanabilir karakterler, ek mahalleler ve yeni soygunlar konuşuluyor; bunlar doğrulanmadı.",
+   "category": "Haber",
+   "tags": [
+    "genişleme",
+    "expansion",
+    "DLC",
+    "hikâye modu",
+    "single player",
+    "GTA Online",
+    "Forbes",
+    "Paul Tassi",
+    "iddia"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-30T14:37:49Z",
+   "checkedAt": "2026-12-01T20:49:41.320Z"
+  },
+  {
+   "id": "x-gtaclipper-bekci-kopeklerine-mama",
+   "url": "https://x.com/GTAClipperLive/status/2127470915453940056",
+   "author": "@GTAClipperLive",
+   "network": "x",
+   "title": "İpucu: Düşman bekçi köpeklerini ödül mamasıyla “rüşvet” vererek yatıştırabilirsin",
+   "summary": "Paylaşılan videoya göre GTA 6’da düşman bekçi köpeklerine ödül maması vererek onları kendi tarafına çekebiliyorsun; yani öldürmek zorunda değilsin. Video 2 milyondan fazla görüntülendi. Yanıtlarda bir oyuncu, kendi denemesinde Jason’ın bunu yapmadığını yazdı.",
+   "category": "İpucu",
+   "tags": [
+    "köpek",
+    "dog",
+    "bekçi köpeği",
+    "guard dog",
+    "mama",
+    "treat",
+    "gizlilik",
+    "stealth",
+    "ipucu",
+    "tip"
+   ],
+   "spoiler": "none",
+   "postedAt": "2026-11-30T18:32:47Z",
+   "checkedAt": "2026-12-01T20:49:41.320Z"
   }
  ]
 }
