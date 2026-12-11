@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 278,
-  "publishedAt": "2026-12-10T19:08:05.300Z",
+  "revision": 281,
+  "publishedAt": "2026-12-11T09:03:45.151Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -1723,6 +1723,91 @@
       "id": "g-insider-gaming-yama-8-aralik",
       "name": "Insider Gaming",
       "url": "https://insider-gaming.com/gta-6-patch-notes/"
+    },
+    {
+      "id": "g-gamerant-com-c6e098b6",
+      "name": "GameRant",
+      "url": "https://gamerant.com/gta-6-1010-murals-locations-grotti-cheetah-free-garage/"
+    },
+    {
+      "id": "g-gamingpromax-com-b55f5260",
+      "name": "GamingProMax",
+      "url": "https://gamingpromax.com/gta-6-brainwashing-president-assassination-guide/"
+    },
+    {
+      "id": "g-gta6-house-34095d45",
+      "name": "GTA6.house",
+      "url": "https://gta6.house/guides/gta-6-brainwashing-quest-assassinate-president-russo"
+    },
+    {
+      "id": "g-pushsquare-com-4058d329",
+      "name": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-permanent-stat-boosts"
+    },
+    {
+      "id": "g-pushsquare-com-8d3e0f55",
+      "name": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough"
+    },
+    {
+      "id": "g-powerpyx-com-be7af8ce",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-d052a51a",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-ff55cba7",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-960f8b05",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-118b3ec8",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-ae924fe2",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/"
+    },
+    {
+      "id": "g-powerpyx-com-304a3f73",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/"
+    },
+    {
+      "id": "g-vice-com-10bda410",
+      "name": "VICE",
+      "url": "https://www.vice.com/en/article/can-you-save-nicole-in-gta-6/"
+    },
+    {
+      "id": "g-screenrant-com-f88b4583",
+      "name": "Screen Rant",
+      "url": "https://screenrant.com/gta-secret-hit-kingpin-bowling-trophy-gutterball-shotgun-chapter-2/"
+    },
+    {
+      "id": "g-gamerant-com-f67dd523",
+      "name": "GameRant",
+      "url": "https://gamerant.com/gta-6-brilliant-cuts-jewelry-safe-code-robbery-heist/"
+    },
+    {
+      "id": "g-gamerant-com-51168644",
+      "name": "GameRant",
+      "url": "https://gamerant.com/gta-6-the-sirens-chest-stealth-robbery-heist/"
+    },
+    {
+      "id": "g-gamerant-com-4a365de8",
+      "name": "GameRant",
+      "url": "https://gamerant.com/gta-6-quick-buck-hamlet-safe-code-payday-loans-rob-heist/"
     }
   ],
   "articles": [
@@ -4442,12 +4527,14 @@
         "Kaynaklara göre toplam 7 dükkân var; ödemeler 2.000 ile 25.000 dolar arası. Altı tanesi Vice-Dale County'de, biri Kelly County'de.",
         "Çalınan işaretli banknotlar Dye Pack Jammer olmadan bozdurulamaz; Tyrone ve Yasmani bu banknotlar için orta/yüksek oran veriyor.",
         "Yasmani, Payday Loan'lardan ikisini soymadan güvenlik aracı ipuçlarını satmıyor; yani bunlar sonraki büyük kasa soygunlarının ön koşulu.",
-        "7 dükkânın hepsi 100% listesi ve 'A Long Road' için gerekli. GamerFuzion, bankaya girmeden önce döngüyü öğrenmek için en kolay iş olarak öneriyor."
+        "7 dükkânın hepsi 100% listesi ve 'A Long Road' için gerekli. GamerFuzion, bankaya girmeden önce döngüyü öğrenmek için en kolay iş olarak öneriyor.",
+        "Topluluk bilgisi (GameRant, doğrulanmadı): Hamlet'teki Quick Buck'ta kasa şifresini arka odadaki çalışanı tehdit ederek alabilirsin; çalışan bayılır ya da ölürse şifre ön kasadaki yeşil yapışkan nottadır."
       ],
       "sourceIds": [
         "g-powerpyx-com-dce872bc",
         "g-gamerfuzion-com-9281aff7",
-        "kaynak-powerpyx-com-499e40"
+        "kaynak-powerpyx-com-499e40",
+        "g-gamerant-com-4a365de8"
       ],
       "category": "Görevler ve Yan Görevler › Soygunlar",
       "kind": "community",
@@ -4456,7 +4543,7 @@
         "Xbox Series"
       ],
       "spoiler": "minor",
-      "checkedAt": "2026-11-20T02:38:33.129Z",
+      "checkedAt": "2026-12-11T09:03:45.151Z",
       "mission": "Payday Loans",
       "bolum": 3
     },
@@ -4678,12 +4765,16 @@
         "Yasmani's Jewelry Jobs görevi kuyumcuları açıyor. En yüksek aralık (14.000-25.000 dolar): Donovan Banks & Co., Icegem Diamonds & Watches, Blanc & Giroux, Roval Jewelry, Covgari, Akoya Jewelers, Rococo Rich, Legendary Custom Jewelry, Skala ve Kowalski.",
         "Orta aralık ($9k-20k): Victoria Lee Jeweler, Plush, All That Glitters, Peacock, Marshal's, Brilliant Cuts.",
         "Vitrin kırıldıktan sonra arka oda kasasını da soy; polis gelmeden çık. Birden çok kuyumcuyu art arda soymak mümkün.",
-        "Mücevheri fence'e satmalısın; Yasmani mücevherde yüksek oran veriyor. 100% listesi 34/35 smash 'n' grab ve 100.000 dolarlık mücevher satışı istiyor."
+        "Mücevheri fence'e satmalısın; Yasmani mücevherde yüksek oran veriyor. 100% listesi 34/35 smash 'n' grab ve 100.000 dolarlık mücevher satışı istiyor.",
+        "Topluluk bilgisi (GameRant, doğrulanmadı): Belville'deki Brilliant Cuts'ta şifreli kasa yok; \"No Entry\" kapısını Snap Gun ile açıp alarmı kapat ve kamera kaydını yok et.",
+        "Topluluk bilgisi (GameRant, doğrulanmadı): Key Lento'daki The Siren's Chest'te şifreli kasa yok; maske tak, tezgâhın arkasındaki alarmı kapatıp kamera kaydını yok et, sonra vitrinleri kır."
       ],
       "sourceIds": [
         "g-powerpyx-com-59326fd4",
         "kaynak-powerpyx-com-11f607",
-        "kaynak-powerpyx-com-63fd47"
+        "kaynak-powerpyx-com-63fd47",
+        "g-gamerant-com-f67dd523",
+        "g-gamerant-com-51168644"
       ],
       "category": "Görevler ve Yan Görevler › Soygunlar",
       "kind": "community",
@@ -4692,7 +4783,7 @@
         "Xbox Series"
       ],
       "spoiler": "minor",
-      "checkedAt": "2026-11-20T02:38:33.129Z",
+      "checkedAt": "2026-12-11T09:03:45.151Z",
       "mission": "Smash 'n' Grab: Jewelry Stores",
       "bolum": 3
     },
@@ -4841,11 +4932,13 @@
         "Kasayı Sticky Bomb ile patlat; hepsini aldıktan sonra salondan çık.",
         "Çıkışta 2 yıldız arama seviyesi alırsın; araç çalıp polisi atlat.",
         "Bronz Let's Go Bowling kupası üç eşyanın hepsini istiyor; kaçırdıysan operasyon Chapter 3'te birkaç hafta sonra yeniden açılıyor.",
-        "Not: kasa kodu rehberlere göre değişebilir; oyunda patlatmak güvenilir yol."
+        "Not: kasa kodu rehberlere göre değişebilir; oyunda patlatmak güvenilir yol.",
+        "Topluluk bilgisi (Screen Rant, doğrulanmadı): Kasa şifresi olarak 0300 bildiriliyor; şifre değişebilir."
       ],
       "sourceIds": [
         "g-powerpyx-com-1fee1f2c",
-        "g-powerpyx-com-fb817dad"
+        "g-powerpyx-com-fb817dad",
+        "g-screenrant-com-f88b4583"
       ],
       "category": "Görevler ve Yan Görevler › Çete operasyonları",
       "kind": "community",
@@ -4854,7 +4947,7 @@
         "Xbox Series"
       ],
       "spoiler": "minor",
-      "checkedAt": "2026-11-20T02:38:33.129Z",
+      "checkedAt": "2026-12-11T09:03:45.151Z",
       "mission": "Hit Kingpin Bowling",
       "bolum": 2
     },
@@ -8655,12 +8748,14 @@
         "7) SWAT kamyonundan duman atıcıyı alıp sokaktaki polis arabalarına duman atın ve otobüse koşun.",
         "8) Jason olarak Nicole'ü bodrumdan teslimat alanına çıkarın (inişte flaş bombasına dikkat) ve SWAT aracına binin. 9) Lucia olarak peşinizdekileri vurun, Raul'un verdiği sınırsız bombaatarı kullanın; helikopteri otobüsün arkasındayken bombalayın veya Focus'la pilotu vurun. 10) Jason olarak otobanda polis arabalarına çarpıp otobüsün yanına gelin ve atlayın; Raul söyleyince solda kalın.",
         "İpuçları: Professional rating için silahları düşmanların elinden vurun. Seçim veya altın madalya şartı kaynakta listelenmemiş. Ödül $120,000. Görev doğrudan Chapter 4'ün ilk görevi Ocean Beach'e bağlanır.",
-        "Topluluk bilgisi (Insider Gaming, doğrulanmadı): 8 Aralık 2026 güncellemesi, görevde öldükten sonra minibüsteki patlayıcı çantalarının kaybolması hatasını düzeltti."
+        "Topluluk bilgisi (Insider Gaming, doğrulanmadı): 8 Aralık 2026 güncellemesi, görevde öldükten sonra minibüsteki patlayıcı çantalarının kaybolması hatasını düzeltti.",
+        "Topluluk bilgisi (VICE, doğrulanmadı): Nicole'ü kurtarmak için süre dolmadan kasanın ortasındaki 10 büyük para destesinin hepsini al, küçük yığınları sonraya bırak ve soygundan önce manuel kayıt yap."
       ],
       "sourceIds": [
         "g-gtabase-com-174707df",
         "g-powerpyx-com-5138dc61",
-        "g-insider-gaming-yama-8-aralik"
+        "g-insider-gaming-yama-8-aralik",
+        "g-vice-com-10bda410"
       ],
       "category": "Görevler ve Yan Görevler › Ana hikâye",
       "kind": "community",
@@ -8669,7 +8764,7 @@
         "Xbox Series"
       ],
       "spoiler": "minor",
-      "checkedAt": "2026-12-10T19:08:05.300Z",
+      "checkedAt": "2026-12-11T09:03:45.151Z",
       "mission": "The Cartel Heist",
       "order": 77,
       "bolum": 3
@@ -10845,6 +10940,264 @@
       "spoiler": "minor",
       "checkedAt": "2026-12-10T19:08:05.233Z",
       "mission": "Four Horsemen Mystery",
+      "bolum": null
+    },
+    {
+      "id": "gorev-new-1010-x-grotti-collab",
+      "title": "GTA 6 'New 1010 X Grotti Collab' görevi nasıl yapılır?",
+      "summary": "1010 duvar resimlerinin fotoğraflarını çekip özel bir Grotti Cheetah kazandığın gizli yan görev.",
+      "body": [
+        "Başladığı yer: Vice City.",
+        "Görev, 3. bölümün belirli bir kısmında görünen bir Snapmatic paylaşımıyla başlıyor. Paylaşım, 1010 ile Grotti ortaklığında 1995 model bir Cheetah verileceğini duyuruyor.",
+        "Beş 1010 duvar resmini telefonunla fotoğrafla: Vice Beach'in kuzeyindeki Privatized Gains Socialized Gains, Crosstown tren istasyonu (boyalı trenin istasyonda durmasını bekle), Rockridge'deki Parlor Apartments çatısı, Piker Financial Center kulesinin tepesi ve New Quay Plaza.",
+        "1010'dan kazandığını bildiren mesajı bekle. Ardından Saltor Towing'in yasadışı operasyonlarının arkasındaki gizli garaja git ve 1010 kodunu gir.",
+        "Ödül özel Grotti Cheetah; kişisel aracın olarak kaydedebilir ya da süper araba alıcısına satabilirsin.",
+        "Uyarı: Bazı oyuncular görevi tetikleyemediğini söylüyor ve paylaşım kaçırılabilir olabilir. Her bölümü bitirmeden önce manuel kayıt al."
+      ],
+      "sourceIds": [
+        "g-gamerant-com-c6e098b6"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "New 1010 X Grotti Collab",
+      "bolum": null
+    },
+    {
+      "id": "gorev-project-rumba",
+      "title": "GTA 6 'Project Rumba' (Brainwashing) görevi nasıl yapılır?",
+      "summary": "President Russo's Bunkers zincirinin devamı: beyin yıkama programına girip zaman döngüsünü çözdüğün gizli görev.",
+      "body": [
+        "Görevi veren: Jose Bermudez · Başladığı yer: North Mariana County (IAA Black Site).",
+        "Ön koşul President Russo's Bunkers görevi. İkinci sığınağın (IAA Black Site) kontrol odasındaki son düğmeye bas, ekranı açık TV odasındaki koltuğa otur ve simülasyonu başlat.",
+        "Döngülerde sırayla çalan kırmızı telefonları yanıtla. Resepsiyondaki saati kullanarak temiz geçmiş ile harabe gelecek arasında geçiş yap.",
+        "Numaralı yataklardan çıkan 090607 kodunu tuş takımına gir. Bilgisayara 'President Russo 0612' ile bağlan; önce 'Open Your Eyes' ve 'Find the Source' seçeneklerini kullan.",
+        "Laboratuvarda oyuncak ayılı fotoğrafı ekran kızarana kadar yakından incele; silah kutusu açılır. Son döngüde 'Break the Cycle'ı seç ve kırmızı kapılardan geç.",
+        "Russo'yu öldürmen gerekiyor; yaralamak yetmez, kaçarsa deneme başarısız olur. Focus kullanmak işini kolaylaştırır.",
+        "Ödül: kalıcı azami Focus artışı, Brainwasher 1922 tabancası ve bir dövme. Tabancanın nerede alındığı konusunda anlatımlar ayrışıyor; TV'nin yanına ve laboratuvardaki kutuya bak."
+      ],
+      "sourceIds": [
+        "g-gamingpromax-com-b55f5260",
+        "g-gta6-house-34095d45",
+        "g-pushsquare-com-4058d329"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "major",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Project Rumba",
+      "bolum": null
+    },
+    {
+      "id": "gorev-ghost-ship",
+      "title": "GTA 6 'Ghost Ship' görevi nasıl yapılır?",
+      "summary": "Little Hardin Island fenerinde gece başlayan, hayalet gemiye uzanan gizli görev.",
+      "body": [
+        "Başladığı yer: Little Hardin Island feneri.",
+        "Haritanın kuzeydoğu ucuna yakın Little Hardin Island'a tekneyle git. Gece yarısından sonra fenerin tepesine çık; iki hayalet göreceksin ve biri diğerini aşağı itecek. Rehbere göre sabah olunca gemi görünmüyor.",
+        "Dikkatlice aşağı in, merdivenin dibindeki fotoğrafı oku. Fenerin batısındaki terk edilmiş binaya girip birinci kattaki şömineden günlüğü al.",
+        "Adanın en kuzey noktasındaki balıkçı teknesinden dalış takımını al. Fenerin doğusunda, kayalık şeridin yakınında sis geri gelene kadar ilerle; dalıp metal dedektörle batık tekneyi bul.",
+        "Batıktan Cursed Knife'ı al, fırtınada fenere dön, tepeye çık ve dürbünle kuzeydoğuya bakarak Hayalet Gemi'yi gör.",
+        "Ödül: rehbere göre yalnızca Cursed Knife adlı benzersiz yakın dövüş silahı."
+      ],
+      "sourceIds": [
+        "g-pushsquare-com-8d3e0f55"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Ghost Ship",
+      "bolum": null
+    },
+    {
+      "id": "gorev-dale-mamba",
+      "title": "GTA 6 '¡Dale Mamba!' görevi nasıl yapılır?",
+      "summary": "Randy için Leaf Links'teki malikâneden Declasse Mamba GT'yi anahtarıyla çaldığın görev.",
+      "body": [
+        "Görevi veren: Randy · Başladığı yer: Leaf Links, Vice Beach.",
+        "Randy's Wish List için yaklaşık beş araç teslim edip 4. bölüme ulaşınca Randy seninle iletişime geçiyor. Lucia ya da Jason ile Leaf Links'e gidip Randy'yi ara.",
+        "Bu aracın anahtarı gerekiyor. Muhafızlar seni görürse saldırır; gizlice ilerleyip onları yakalayarak ya da yumrukla bayıltarak etkisiz hale getirebilirsin.",
+        "Anahtar, oturma odasında kanepenin arkasındaki kırmızı tepside. Ev sahibini görmezden gelebilir ya da bayıltabilirsin.",
+        "Araba, ana ev bölümünden önce sağdaki araç yolunda. Leonida Auto World'e teslim et.",
+        "Ödül: 12.110 $ ve araç durumu bonusu. Ardından Randy, takip cihazlı araçların kaydı ve satışını açmak için arıyor."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-be7af8ce"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Dale Mamba",
+      "bolum": null
+    },
+    {
+      "id": "gorev-donnie-s-lost-drugs",
+      "title": "GTA 6 'Donnie's Lost Drugs' görevi nasıl yapılır?",
+      "summary": "Donnie'nin batan teknesindeki kokaini dalışla bulup Brian'a götürdüğün isteğe bağlı görev.",
+      "body": [
+        "Görevi veren: Brian · Başladığı yer: Mariana County'nin kuzeydoğusu, açık deniz.",
+        "1. bölümde 'Swamped' görevinden sonra kendiliğinden açılıyor. Bu, paketleri karada aradığın 'Find the Lost Drugs' görevinden ayrı bir görev.",
+        "Arama alanı Key Lento'nun kuzey kıyısı açıklarında, Atlantik'te. Kıyıdan bir tekne alıp git; yüzmek çok uzun sürer.",
+        "Pembe alanın güneydoğu kısmında dal, dipteki batık tekneyi bul, arkasındaki bölmeyi açıp çantayı al.",
+        "Çantayı Brian's Lockup'a götür. Ödül: 1.200 $."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-d052a51a"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Donnie's Lost Drugs",
+      "bolum": null
+    },
+    {
+      "id": "gorev-hit-avery-pawn",
+      "title": "GTA 6 'Hit Avery Pawn' görevi nasıl yapılır?",
+      "summary": "Port Gellhorn'daki rehinci dükkânını soyduğun 2. bölüm isteğe bağlı görevi.",
+      "body": [
+        "Görevi veren: Lucia · Başladığı yer: Port Gellhorn, Kelly County.",
+        "2. bölümde 'Coffee Break' bitince haritada açılan dört isteğe bağlı işten biri.",
+        "Port Gellhorn'daki rehinciye git, silahla çalışanları tehdit et ve vitrinleri kırıp mücevherleri topla.",
+        "Tehdit edilen çalışanlar arka kasanın şifresini verebiliyor (rehberdeki örnek 6499; değişebilir). Kasa kapısını kırıp kasayı aç.",
+        "Vitrin ya da kapı kırmak polisi çağırır ve 2 yıldız verir. Erken kaçarsan daha az ganimet alırsın.",
+        "Hızlı bir spor motorla trafiğin arasından ya da arazi yolundan kaç. Sonra çantayı Port Gellhorn'daki Dunk'ın karavanında paraya çevirebilirsin."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-ff55cba7"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Hit Avery Pawn",
+      "bolum": null
+    },
+    {
+      "id": "gorev-impounded-vehicle",
+      "title": "GTA 6 'Impounded Vehicle' görevi nasıl yapılır?",
+      "summary": "Lucia'nın çekilen aracını polis otoparkından geri aldığın görev.",
+      "body": [
+        "Görevi veren: Lucia · Başladığı yer: Port Gellhorn, Kelly County.",
+        "'Breakfast Run' sonrasında Lucia'nın aracı otomatik olarak çekiliyor. Görev 'Coffee Break' bitince haritada açılıyor.",
+        "Port Gellhorn'da polis karakolunun yakınındaki yeşil araç ikonuna git ve çitin içinden geçerek gir.",
+        "İki polis seni görür ve 2 yıldız alırsın. Hemen aracına binip kaç.",
+        "İpucu: Suç işledikten sonra kişisel aracını polis arama alanında bırakırsan yine çekilebilir. Sonradan Scooter Bros uygulamasından ücret karşılığı geri alabilirsin."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-960f8b05"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Impounded Vehicle",
+      "bolum": null
+    },
+    {
+      "id": "gorev-yasmani-s-bank-jobs",
+      "title": "GTA 6 'Yasmani's Bank Jobs' görevi nasıl yapılır?",
+      "summary": "Yasmani'den kasa şifreli küçük banka ipuçları satın aldığın yan iş.",
+      "body": [
+        "Görevi veren: Yasmani · Başladığı yer: Little Cuba, Vice City.",
+        "4. bölüme gelip Yasmani'nin önceki soygun ipuçlarını bitirince açılıyor. İpucu için ödeme yapıyorsun, o da kasa şifresini veriyor.",
+        "İpucundaki bankaya git. Gişe bölümünün kapısı kilitliyse alarmı çaldırmamak için Snap Gun kullan. Tuş takımlı arka kapıyı yapışkan bombayla açman gerekir ve bu alarmı çaldırır.",
+        "Arka taraftaki kasayı Yasmani'nin şifresiyle aç, sonra işaretli banknotları ona sat. Kazanç yere göre değişiyor; rehbere göre kasa başına genelde 20.000 $ civarı.",
+        "Dikkat: 'That's Where the Money Is…' görevini önce bitirirsen zincir doğrudan 'Tail the Security Van'a atlayabilir. Rehbere göre bu tamamlama yüzdesini etkilemiyor."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-118b3ec8"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Yasmani's Bank Jobs",
+      "bolum": null
+    },
+    {
+      "id": "gorev-buy-lucia-a-necklace",
+      "title": "GTA 6 'Buy Lucia a Necklace' görevi nasıl yapılır?",
+      "summary": "Key Lento'daki The Siren's Chest'ten Lucia'ya kolye aldığın isteğe bağlı görev.",
+      "body": [
+        "Görevi veren: Lucia · Başladığı yer: Key Lento, Mariana County.",
+        "1. bölümde 'Feng Shui' bitince açılıyor; Jason ile yapılıyor.",
+        "Key Lento'nun güneyinde, berberin yanındaki The Siren's Chest kuyumcusuna git, tezgâhtarla konuş ve 475 $ ödeyip kolyeyi al.",
+        "Kolye 2. bölümde işe yarıyor: Lucia onu teminat olarak sunup bir görevi kolaylaştırabiliyor.",
+        "Ödül: Lucia ile ilişki artışı."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-ae924fe2"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Buy Lucia a Necklace",
+      "bolum": null
+    },
+    {
+      "id": "gorev-get-lucia-s-clothes",
+      "title": "GTA 6 'Get Lucia's Clothes' görevi nasıl yapılır?",
+      "summary": "Lucia hapisten çıkmadan önce Andy'den kıyafet aldığın isteğe bağlı görev.",
+      "body": [
+        "Görevi veren: Lucia / Andy · Başladığı yer: Key Lento, Mariana County.",
+        "1. bölümde 'Feng Shui'den bir süre sonra bilinmeyen numaradan Andy arıyor; aramayı yanıtla.",
+        "Key Lento'nun kuzeyinde barmenle konuş; masaları temizleyen kadın Andy.",
+        "Andy ile arabasına yürü, kıyafet çantasını al ve kendi aracının bagajına koyup kapat.",
+        "Çantayı kaybetme; Lucia'yı hapisten alırken yanında olsun. Ödül: Lucia ile ilişki artışı."
+      ],
+      "sourceIds": [
+        "g-powerpyx-com-304a3f73"
+      ],
+      "category": "Görevler ve Yan Görevler › Yan görevler",
+      "kind": "community",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "spoiler": "minor",
+      "checkedAt": "2026-12-11T09:03:45.066Z",
+      "mission": "Get Lucia's Clothes",
       "bolum": null
     }
   ],
@@ -15033,11 +15386,11 @@
       "category": "Silah",
       "x": 0.67,
       "y": 0.52,
-      "description": "Vice-Dale County'de, Vice City'de genişletilmiş envanterli bir Ammu-Nation. Tam koordinat henüz yok; Vice City bölgesinde listelenir.",
+      "description": "Vice-Dale County'de, Vice City'de genişletilmiş envanterli bir Ammu-Nation. Tam koordinat henüz yok; Vice City bölgesinde listelenir. Topluluk bilgisi (gta.wiki, doğrulanmadı): Dükkân, Southside'da VCIA'nın güneyindeki Gator Plaza alışveriş merkezinin içinde.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-11-20T02:02:45.161Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -15424,11 +15777,11 @@
       "category": "Araç",
       "x": 0.602,
       "y": 0.756,
-      "description": "Shoeless Keys'te Grassrivers Cafe & Deli'nin kuzeyindeki terk edilmiş benzin istasyonunun arkasında. Tam koordinat henüz yok; Shoeless Keys bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Bu araç sürülmez, WAiNK ile taranır (Ultimate Edition görevi); onarılmış hali Capri'nin doğusundaki Wyman'ın hurdalığından alınır.",
+      "description": "Shoeless Keys'te Grassrivers Cafe & Deli'nin kuzeyindeki terk edilmiş benzin istasyonunun arkasında. Tam koordinat henüz yok; Shoeless Keys bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Bu araç sürülmez, WAiNK ile taranır (Ultimate Edition görevi); onarılmış hali Capri'nin doğusundaki Wyman'ın hurdalığından alınır. Topluluk bilgisi (Push Square, doğrulanmadı): Terk edilmiş benzin istasyonu Old Fort Rd üzerinde; hurdayı istasyonun ana binasının arkasında ara.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16087,11 +16440,11 @@
       "category": "Mülk",
       "x": 0.291,
       "y": 0.357,
-      "description": "Port Gellhorn'da; Chapter 2'nin başında açılır. Tam koordinat henüz yok; Port Gellhorn bölgesinde listelenir.",
+      "description": "Port Gellhorn'da; Chapter 2'nin başında açılır. Tam koordinat henüz yok; Port Gellhorn bölgesinde listelenir. Topluluk bilgisi (gta.wiki, doğrulanmadı): Motel, US-183 yolunun CR-62 ile kesiştiği kavşağın hemen yanında; yakınındaki diğer yapılar bir Alpha benzin istasyonu ile bir Taco Bomb.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-11-20T02:02:45.161Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "minor",
@@ -16138,11 +16491,11 @@
       "category": "Mülk",
       "x": 0.419,
       "y": 0.395,
-      "description": "Kelly County'de Historic Route 628 üzerinde; Vice City Real Estate uygulaması üzerinden 4.000 dolar. Tam koordinat henüz yok; Kelly County bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulaması 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık.",
+      "description": "Kelly County'de Historic Route 628 üzerinde; Vice City Real Estate uygulaması üzerinden 4.000 dolar. Tam koordinat henüz yok; Kelly County bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulaması 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Kelly County'nin orta kesiminde, Port Gellhorn'un doğusunda kalıyor.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16155,11 +16508,11 @@
       "category": "Mülk",
       "x": 0.656,
       "y": 0.396,
-      "description": "Belville'de; Vice City Real Estate uygulaması üzerinden 7.600 dolar. Tam koordinat henüz yok; Belville bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık.",
+      "description": "Belville'de; Vice City Real Estate uygulaması üzerinden 7.600 dolar. Tam koordinat henüz yok; Belville bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Leonard County'nin güneyinde, Belville'in batı tarafında.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16172,11 +16525,11 @@
       "category": "Mülk",
       "x": 0.621,
       "y": 0.54,
-      "description": "Salton'da; Vice City Real Estate uygulaması üzerinden 12.000 dolar. Tam koordinat henüz yok; Salton bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık.",
+      "description": "Salton'da; Vice City Real Estate uygulaması üzerinden 12.000 dolar. Tam koordinat henüz yok; Salton bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Vice-Dale County'nin güney kesiminde, Vice City Uluslararası Havalimanı'nın doğusunda.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16189,11 +16542,11 @@
       "category": "Mülk",
       "x": 0.553,
       "y": 0.357,
-      "description": "Ambrosia'da; Vice City Real Estate uygulaması üzerinden 16.800 dolar. Tam koordinat henüz yok; Ambrosia bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık.",
+      "description": "Ambrosia'da; Vice City Real Estate uygulaması üzerinden 16.800 dolar. Tam koordinat henüz yok; Ambrosia bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Uygulama 2. Bölümdeki 'Daily Driver' görevinden sonra açılır; garaj tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Ambrosia'nın kuzeyinde, kasabanın büyük anıtının yakınında.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16206,11 +16559,11 @@
       "category": "Mülk",
       "x": 0.553,
       "y": 0.357,
-      "description": "Ambrosia'da, Allied Crystal'de; fiyatı 21.600 dolar. Tam koordinat henüz yok; Ambrosia bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık.",
+      "description": "Ambrosia'da, Allied Crystal'de; fiyatı 21.600 dolar. Tam koordinat henüz yok; Ambrosia bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Ambrosia'nın orta kesiminde Route 35 üzerinde, Pay 'N' Spray'in hemen yanında.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16240,11 +16593,11 @@
       "category": "Mülk",
       "x": 0.8495,
       "y": 0.489,
-      "description": "Vice Beach'te; fiyatı 34.000 dolar. Tam koordinat henüz yok; Vice Beach bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık.",
+      "description": "Vice Beach'te; fiyatı 34.000 dolar. Tam koordinat henüz yok; Vice Beach bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Washington Island'daki Bay Harbor'da, Washington Beach'in kuzeyinde.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16257,11 +16610,11 @@
       "category": "Mülk",
       "x": 0.857,
       "y": 0.526,
-      "description": "Ocean Beach'te; fiyatı 40.000 dolar. Tam koordinat henüz yok; Ocean Beach bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık.",
+      "description": "Ocean Beach'te; fiyatı 40.000 dolar. Tam koordinat henüz yok; Ocean Beach bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): Vice City Real Estate uygulamasından alınır ('Daily Driver' sonrası); tek araçlık. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Ocean Beach'te Y Hotel'in güneyinde.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -16291,11 +16644,11 @@
       "category": "Mülk",
       "x": 0.431,
       "y": 0.703,
-      "description": "Watson Bay'de; Ultimate Edition'a özel garaj. Tam koordinat henüz yok; Watson Bay bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): 'Thrillbillies' görevinden yaklaşık bir oyun günü sonra haritada mor simgeyle işaretlenir; içinde '67 Vapid Dominator Buggy bekler.",
+      "description": "Watson Bay'de; Ultimate Edition'a özel garaj. Tam koordinat henüz yok; Watson Bay bölgesinde listelenir. Topluluk bilgisi (PowerPyx, doğrulanmadı): 'Thrillbillies' görevinden yaklaşık bir oyun günü sonra haritada mor simgeyle işaretlenir; içinde '67 Vapid Dominator Buggy bekler. Topluluk bilgisi (GameRant, doğrulanmadı): Garaj, Watson Bay'in kuzeydoğu kesiminde, Grassrivers tarafında.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-12-10T19:05:21.181Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -21187,11 +21540,11 @@
       "category": "Yemek",
       "x": 0.656,
       "y": 0.396,
-      "description": "Yol kenarında kaba ahşap bir motorcu barı; Leonard County'deki Belville'de listeleniyor, başka bir kaynak Ambrosia yakınında gösteriyor. (Oyuncu paylaşımı, doğrulanmadı.) Tam koordinat henüz yok; Belville bölgesinde listelenir.",
+      "description": "Yol kenarında kaba ahşap bir motorcu barı; Leonard County'deki Belville'de listeleniyor, başka bir kaynak Ambrosia yakınında gösteriyor. (Oyuncu paylaşımı, doğrulanmadı.) Tam koordinat henüz yok; Belville bölgesinde listelenir. Topluluk bilgisi (gta.wiki, doğrulanmadı): Bar, Belville'in kuzey ucunda Ambrosia sınırına yakın, State Route 27'nin hemen kenarında ve Belville Kanalı yakınında; arka cephesi Lake Leonida'ya bakıyor.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-11-20T02:02:45.161Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
@@ -22955,11 +23308,11 @@
       "category": "Aktivite",
       "x": 0.857,
       "y": 0.526,
-      "description": "GTA Vice City'den dönen otel, Ocean Beach'te Shore Drive üzerinde; geceleri neon şeridiyle fotoğraf noktası. Tam koordinat henüz yok; Ocean Beach bölgesinde listelenir.",
+      "description": "GTA Vice City'den dönen otel, Ocean Beach'te Shore Drive üzerinde; geceleri neon şeridiyle fotoğraf noktası. Tam koordinat henüz yok; Ocean Beach bölgesinde listelenir. Topluluk bilgisi (gta.wiki, doğrulanmadı): Otelin açık hava barı ve havuzu, Shore Drive ile Grape Street'in köşesinde.",
       "sourceIds": [
         "topluluk-rehberleri"
       ],
-      "checkedAt": "2026-11-20T02:02:45.161Z",
+      "checkedAt": "2026-12-11T09:02:23.913Z",
       "platform": "all",
       "gameVersion": "1.0",
       "spoiler": "none",
