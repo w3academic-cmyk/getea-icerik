@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 282,
-  "publishedAt": "2026-12-13T13:17:51.599Z",
+  "revision": 283,
+  "publishedAt": "2026-12-13T20:04:36.623Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -36048,6 +36048,157 @@
       "spoiler": "none",
       "postedAt": "2026-12-07T02:19:33.694Z",
       "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-dexerto-rob-nelson-100-saat",
+      "url": "https://x.com/Dexerto/status/2132166234938495162",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "Rob Nelson: 100 saatten fazla oynadım ama istediğim her şeyi yapamadım",
+      "summary": "Dexerto’nun GamesRadar’a dayandırdığı habere göre Rockstar yöneticisi Rob Nelson, oyunda 100 saatten fazla vakit geçirmesine rağmen iç teslim tarihleri yüzünden her istediğini yapamadığını ve GTA 6’nın aceleyle oynanmaması gerektiğini söyledi.",
+      "category": "Haber",
+      "tags": [
+        "Rob Nelson",
+        "Rockstar",
+        "röportaj",
+        "GamesRadar",
+        "interview"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T17:30:18.799Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-atarita-rob-nelson-npc-kalitesi",
+      "url": "https://x.com/Ataritacom/status/2132151102061600823",
+      "author": "@Ataritacom",
+      "network": "x",
+      "title": "Rob Nelson: RDR2’deki rastgele karşılaşmalar fazla göze batıyordu",
+      "summary": "Atarita’nın aktardığına göre Rockstar North stüdyo başkanı Rob Nelson, RDR2’deki rastgele karşılaşmaların fazla göze battığını, GTA 6’da ise tüm NPC’lerin kalitesini yükselttiklerini söyledi.",
+      "category": "Haber",
+      "tags": [
+        "Rob Nelson",
+        "NPC",
+        "rastgele karşılaşma",
+        "random encounters",
+        "RDR2"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T16:30:10.840Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-gtasix-oyuncular-el-sikisma",
+      "url": "https://x.com/gtasix_/status/2132157839875735581",
+      "author": "@gtasix_",
+      "network": "x",
+      "title": "Jason ve Mattia’nın oyuncuları el sıkışma sahnesini gerçek hayatta yeniden canlandırdı",
+      "summary": "Jason’ın oyuncusu Dylan Rourke ile Mattia’nın oyuncusu Massi Pregoni, oyundaki el sıkışma sahnesini gerçek hayatta yeniden canlandırdı (GTA 6 Updates paylaşımı).",
+      "category": "Haber",
+      "tags": [
+        "Dylan Rourke",
+        "Massi Pregoni",
+        "Jason",
+        "Mattia",
+        "oyuncular",
+        "cast"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T16:56:57.260Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-notch-yuzde-20-tamamlama",
+      "url": "https://x.com/notch/status/2132143019247763491",
+      "author": "@notch",
+      "network": "x",
+      "title": "Notch GTA 6’yı oynuyor: %20 tamamlama, öğretici bitmek üzere",
+      "summary": "Minecraft’ın yaratıcısı Notch, oyunun %20’sini tamamladığını, artık klavye-fare ile PC’de oynamayı dilediğini yazdı. Kişisel izlenimdir.",
+      "category": "Topluluk",
+      "tags": [
+        "Notch",
+        "izlenim",
+        "PC",
+        "first impressions"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T15:58:03.747Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-demarke-60-milyon-satis",
+      "url": "https://x.com/demarkegaming/status/2132090666108797404",
+      "author": "@demarkegaming",
+      "network": "x",
+      "title": "GTA 6 60 milyon satışa ulaştı (Alinea Analytics)",
+      "summary": "De Marke Gaming, Alinea Analytics tahminine dayanarak GTA 6’nın 60 milyon satışa ulaştığını paylaştı. Resmî Rockstar/Take-Two rakamı değil, analist tahminidir.",
+      "category": "Haber",
+      "tags": [
+        "satış",
+        "sales",
+        "Alinea Analytics",
+        "60 milyon"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T12:30:01.786Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-frenchrapus-yildirim-iddiasi",
+      "url": "https://x.com/FrenchRapUS/status/2132165150417256947",
+      "author": "@FrenchRapUS",
+      "network": "x",
+      "title": "İddia: GTA 6’da sokakta ya da araçtayken yıldırım çarpabiliyor",
+      "summary": "FrenchRapUS, oyunda yıldırım çarpmasının mümkün olduğunu gösteren bir video paylaştı. Doğrulanmadı; getea tarafında test edilmedi.",
+      "category": "Gizli",
+      "tags": [
+        "yıldırım",
+        "lightning",
+        "hava durumu",
+        "weather",
+        "iddia"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T17:26:00.229Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-marvelmania-batman-parodi-kostum",
+      "url": "https://x.com/Sksj002/status/2132162889041715537",
+      "author": "@Sksj002",
+      "network": "x",
+      "title": "İddia: Gizli Batman parodi kostümü ve yeri",
+      "summary": "Marvel Mania, oyunda gizli bir Batman parodisi kostümü bulunduğunu ve yerini gösterdiğini paylaştı. Konum doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "kostüm",
+        "Batman",
+        "parodi",
+        "costume",
+        "easter egg"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T17:17:01.075Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-enigma-gece-yarisi-ankesorlu-telefon",
+      "url": "https://x.com/EnigmaGamingX/status/2132128593727861156",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: “Gece yarısı ankesörlü telefon gizemi” (3 telefon)",
+      "summary": "Enigma Gaming, haritada işaretlediği 3 ankesörlü telefonda yeni bir gizem olduğunu iddia ediyor. Konumlar ve içerik doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "ankesörlü telefon",
+        "payphone",
+        "gizem",
+        "mystery",
+        "iddia"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T15:00:44.435Z",
+      "checkedAt": "2026-12-13T20:04:36.623Z"
     }
   ]
 }
