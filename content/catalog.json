@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 281,
-  "publishedAt": "2026-12-11T09:03:45.151Z",
+  "revision": 282,
+  "publishedAt": "2026-12-13T13:17:51.599Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -35754,6 +35754,300 @@
       "spoiler": "none",
       "postedAt": "2026-11-30T18:32:47Z",
       "checkedAt": "2026-12-01T20:49:41.320Z"
+    },
+    {
+      "id": "x-bpthaber-irak-yasagi",
+      "url": "https://x.com/bpthaber/status/2130694518458490883",
+      "author": "@bpthaber",
+      "network": "x",
+      "title": "Irak GTA 6’yı yasakladı",
+      "summary": "BPT’nin paylaşımına göre GTA 6, şiddet içerdiği ve kamu ahlakına aykırı bulunduğu gerekçesiyle Irak’ta yasaklandı. Resmî karar metni paylaşımda yok; ayrıntı netleşince güncellenecek.",
+      "category": "Haber",
+      "tags": [
+        "yasak",
+        "ban",
+        "Irak",
+        "Iraq",
+        "sansür"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-09T16:02:14.247Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-neoldu-charger-dom",
+      "url": "https://x.com/neoldu/status/2127685843452354860",
+      "author": "@neoldu",
+      "network": "x",
+      "title": "Ahırdaki 1969 Charger, Dom’un arabasına çevrildi",
+      "summary": "Paylaşıma göre bir yayıncı GTA 6’da ahırda kullanılamayacak halde duran 1969 model bir Charger buldu ve onu Hızlı ve Öfkeli’deki Dom’un Charger’ına dönüştürdü. Aracın tam konumu paylaşımda belirtilmemiş.",
+      "category": "Araç",
+      "tags": [
+        "Charger",
+        "1969",
+        "ahır",
+        "barn find",
+        "Hızlı ve Öfkeli",
+        "özelleştirme"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-01T08:46:50.227Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-bpthaber-nc-polis",
+      "url": "https://x.com/bpthaber/status/2127833504004084019",
+      "author": "@bpthaber",
+      "network": "x",
+      "title": "Kuzey Carolina polisi: GTA 6 sonrası araç hırsızlığı ihbarları düştü",
+      "summary": "BPT’ye göre ABD Kuzey Carolina polis departmanı, GTA 6’nın çıkışından sonra araç hırsızlığı ihbarlarının %33, soygun ihbarlarının %50 azaldığını açıkladı. Resmî açıklamanın kendisi doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "polis",
+        "police",
+        "istatistik",
+        "North Carolina",
+        "hırsızlık"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-01T18:33:35.246Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-alihld-vicki-dans",
+      "url": "https://x.com/ali_hld13/status/2129855937594712108",
+      "author": "@ali_hld13",
+      "network": "x",
+      "title": "Vicki görevinden sonra kulüpte özel dans (iddia)",
+      "summary": "Paylaşıma göre Chapter 2’nin ilk görevi olan Vicki ile tanışma görevinin hemen ardından kasabadaki kulübe gidilirse Vicki’nin özel dansı izlenebiliyor; birkaç dakika dans edip geldiğiniz için teşekkür ediyor. Başka kaynakla doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "Vicki",
+        "kulüp",
+        "club",
+        "Chapter 2",
+        "gizli sahne",
+        "secret scene"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-07T08:30:00.989Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-dvesf-kasirga-gizli-gorev",
+      "url": "https://x.com/dvesf_yt/status/2129714838029132023",
+      "author": "@dvesf_yt",
+      "network": "x",
+      "title": "Kasırga/Tornado havası gizli bir görevin arkasında (iddia)",
+      "summary": "Paylaşıma göre birçok oyuncu Hurricane/Tornado hava durumunu hiç görmemiş; hava, gizli bir görev tamamlanınca açılıyor ve 5 dakikada alınabiliyor. Görev adı ve adımlar metinde yok, video var; doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "hava durumu",
+        "weather",
+        "kasırga",
+        "hurricane",
+        "tornado",
+        "gizli görev"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-06T23:09:20.231Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-clipper-hava-hatasi-cozum",
+      "url": "https://x.com/GTAClipperLive/status/2132020643029762227",
+      "author": "@GTAClipperLive",
+      "network": "x",
+      "title": "Hava durumu hatası için bir çözüm bulundu",
+      "summary": "GTAClipper’a göre biri GTA 6’daki hava durumu hatası için bir çözüm buldu ve oyuncular işe yaradığını söylüyor. Bir başka paylaşım da YouTube’daki bir anlatımı kaynak gösteriyor. Resmî yama değil, topluluk çözümü; doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "hava durumu",
+        "weather bug",
+        "hata",
+        "fix",
+        "çözüm"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T07:51:46.983Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-demarke-kopru-ucreti",
+      "url": "https://x.com/demarkegaming/status/2131701848352452686",
+      "author": "@demarkegaming",
+      "network": "x",
+      "title": "Köprü geçiş ücretinden kaçınma taktiği (iddia)",
+      "summary": "Paylaşıma göre bir taktikle her köprü geçişinde ödenen 5 doları ödemekten kurtulmak mümkün. Taktiğin ayrıntısı videoda; metinde adım yok, doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "köprü",
+        "bridge",
+        "ücret",
+        "toll",
+        "para",
+        "ipucu"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-12T10:45:00.409Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-gaga-kusursuz-banka-soygunu",
+      "url": "https://x.com/GaGaHaberTR/status/2128162694091899035",
+      "author": "@GaGaHaberTR",
+      "network": "x",
+      "title": "Japon oyuncu bankayı aranma seviyesi yükselmeden soydu",
+      "summary": "GaGa Haber’e göre Japon bir oyuncu GTA 6’da bankayı polisin aranma seviyesi yükselmeyecek kadar kusursuz soydu. Yöntem videoda; yazıda adım adım tarif yok.",
+      "category": "İpucu",
+      "tags": [
+        "soygun",
+        "heist",
+        "banka",
+        "bank",
+        "aranma seviyesi",
+        "wanted level"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-02T16:21:40.279Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-xgarbett-atlantis",
+      "url": "https://x.com/xGarbett/status/2131888141195940033",
+      "author": "@xGarbett",
+      "network": "x",
+      "title": "Sualtında “Atlantis” benzeri kalıntılar",
+      "summary": "Paylaşıma göre sualtında Atlantis girişine benzeyen kalıntılar bulundu ama içeri girilemiyor. Resmî bir bağlantısı doğrulanmadı.",
+      "category": "Easter Egg",
+      "tags": [
+        "Atlantis",
+        "sualtı",
+        "underwater",
+        "kalıntı",
+        "ruins",
+        "easter egg"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-12T23:05:16.084Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-bspgamin-iliski-glitch",
+      "url": "https://x.com/BSPGamin/status/2131469375265771907",
+      "author": "@BSPGamin",
+      "network": "x",
+      "title": "Jason/Lucia ilişkisini anında 4/4 yapan glitch (iddia)",
+      "summary": "Paylaşıma göre yeni bir glitch Jason ve Lucia arasındaki ilişkiyi anında 4/4’e çıkarıyor. Adımlar videoda; yama gelirse çalışmayabilir, doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "glitch",
+        "ilişki",
+        "relationship",
+        "Jason",
+        "Lucia",
+        "hata"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-11T19:21:14.506Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-siyahsancak-kaplan-timsah",
+      "url": "https://x.com/siyahsancakx/status/2128961844534747474",
+      "author": "@siyahsancakx",
+      "network": "x",
+      "title": "Yakalanan kaplan timsahla dövüştürüldü",
+      "summary": "Paylaşıma göre bir oyuncu GTA 6’da yakaladığı kaplanı timsahın yanına getirip ikisini kavga ettirdi. Kaplanın nasıl yakalandığı yazıda yok.",
+      "category": "Topluluk",
+      "tags": [
+        "kaplan",
+        "tiger",
+        "timsah",
+        "alligator",
+        "hayvan",
+        "fizik"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-04T21:17:12.592Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-gusholder-harita-disi-yuzme",
+      "url": "https://x.com/gusholderhaber/status/2128580827475042527",
+      "author": "@gusholderhaber",
+      "network": "x",
+      "title": "Haritanın dışında yüzülebilen gizli bir yer",
+      "summary": "Gusholder’a göre haritanın tamamen dışında yüzülebilen gizli bir bölge bulundu; bazıları hata, bazıları bilinçli diyor. Konumu paylaşımda belirtilmemiş.",
+      "category": "Gizli",
+      "tags": [
+        "harita dışı",
+        "out of map",
+        "yüzme",
+        "swim",
+        "gizli yer",
+        "hata"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-03T20:03:11.046Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-bunnyrabbit-ios27-telefon",
+      "url": "https://x.com/BunssRabbit/status/2130824122405954008",
+      "author": "@BunssRabbit",
+      "network": "x",
+      "title": "Oyun içi telefona iOS 27 modu",
+      "summary": "Moddacı BunnyRabbit, GTA 6’daki telefona iOS 27 arayüzünü koyduğunu paylaştı; işlevli oyun ve uygulamalar da var. Mod henüz yayımlanmış mı belli değil.",
+      "category": "Haber",
+      "tags": [
+        "mod",
+        "iOS 27",
+        "telefon",
+        "iFruit",
+        "moddacılık"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-10T00:37:14.236Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-canadiangtr-digamma",
+      "url": "https://x.com/TheCanadianGTR/status/2131770569666560075",
+      "author": "@TheCanadianGTR",
+      "network": "x",
+      "title": "Digamma: iFruit telefonda Nintendo emülatörü modu",
+      "summary": "Alan’ın paylaşımına göre Digamma, GTA 6’daki iFruit telefonlar için bir Nintendo emülatörü modu. Yalnızca ilk bakış; yayın tarihi ve yasal durum belirsiz.",
+      "category": "Haber",
+      "tags": [
+        "mod",
+        "emülatör",
+        "emulator",
+        "Nintendo",
+        "iFruit",
+        "Digamma"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-12T15:18:04.847Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
+    },
+    {
+      "id": "x-notiplay-gayriresmi-port-online",
+      "url": "https://x.com/NotiPlay_/status/2129762709562651013",
+      "author": "@NotiPlay_",
+      "network": "x",
+      "title": "Gayriresmî PC portunda “GTA 6 Online” (haber)",
+      "summary": "NotiPlay’in aktardığına göre oyunun gayriresmî PC portunda bir GTA 6 Online bulunuyor. Bu yalnızca haberdir; port ve bağlantıları paylaşmıyoruz.",
+      "category": "Haber",
+      "tags": [
+        "gayriresmî port",
+        "unofficial PC port",
+        "Online",
+        "haber"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-07T02:19:33.694Z",
+      "checkedAt": "2026-12-13T13:17:51.599Z"
     }
   ]
 }
