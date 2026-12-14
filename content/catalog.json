@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 283,
-  "publishedAt": "2026-12-13T20:04:36.623Z",
+  "revision": 284,
+  "publishedAt": "2026-12-14T20:04:36.257Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -36199,6 +36199,242 @@
       "spoiler": "minor",
       "postedAt": "2026-12-13T15:00:44.435Z",
       "checkedAt": "2026-12-13T20:04:36.623Z"
+    },
+    {
+      "id": "x-enigma-bogulma-sinematik",
+      "url": "https://x.com/EnigmaGamingX/status/2132181257618419781",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Prolog’da Lucia boğulursa gizli bir ara sahne açılıyor",
+      "summary": "Paylaşıma göre prolog sırasında Lucia suda boğulursa gizli bir ara sahne oynuyor. Video paylaşılmış; başka kaynakla doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli",
+        "ara sahne",
+        "Lucia",
+        "prolog",
+        "secret cutscene",
+        "drown"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T18:30:00Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-enigma-tallaloko-kulube",
+      "url": "https://x.com/EnigmaGamingX/status/2132066404547576290",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Tallaloko’da kulübe: kapı şifresi 7304, 80 bin $ ve koleksiyon kartı",
+      "summary": "Paylaşıma göre Lake Tallaloko’nun batısındaki kamp alanındaki bir kulübede 7304 şifreli kapının ardında 80 bin $’dan fazla ödül ve bir koleksiyon kartı var. Ulaşmak için önce Watson Bay’deki markete gidilmesi gerekiyormuş. Doğrulanmadı; aynı içerik @r4jjesh tarafından da paylaşıldı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli konum",
+        "kasa şifresi",
+        "Tallaloko",
+        "koleksiyon kartı",
+        "secret location",
+        "door code"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T10:53:37Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-enigma-terk-edilmis-ev-kasa",
+      "url": "https://x.com/EnigmaGamingX/status/2132256756403151263",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Terk edilmiş evdeki gizli kasa (şifre 23557)",
+      "summary": "Paylaşıma göre terk edilmiş bir evde şifreli gizli kasa var; içinden nakit, ganimet ve koleksiyon kartı çıkıyormuş. Konum videoda haritada işaretlenmiş ama tam yer yazıyla verilmemiş. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli kasa",
+        "şifre",
+        "koleksiyon kartı",
+        "hidden safe",
+        "loot"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T23:30:00Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-enigma-port-vice-garaj",
+      "url": "https://x.com/EnigmaGamingX/status/2132286954310127947",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Port Vice City’de garaj: efsanevi kart, nadir saldırı tüfeği ve nakit",
+      "summary": "Paylaşıma göre Port Vice City’deki bir garajda efsanevi koleksiyon kartı, nadir bir saldırı tüfeği ve nakit var. Konum videoda haritada işaretli. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli konum",
+        "Port Vice City",
+        "garaj",
+        "koleksiyon kartı",
+        "garage",
+        "loot"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T01:30:00Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-enigma-frampton-sigunak",
+      "url": "https://x.com/EnigmaGamingX/status/2132147283256844443",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Frampton Adaları’nda gizli sığınak: Jason ve Lucia’nın klonları (şifre 3612)",
+      "summary": "Paylaşıma göre Frampton Islands’taki gizli bir sığınakta (kapı şifresi 3612) Jason ve Lucia’nın klonları bulunuyor. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli sığınak",
+        "klon",
+        "Frampton",
+        "bunker",
+        "clones",
+        "door code"
+      ],
+      "spoiler": "major",
+      "postedAt": "2026-12-13T16:15:00Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-ceek-burg-deniz-lab",
+      "url": "https://x.com/ceekszn/status/2132060911246447065",
+      "author": "@ceekszn",
+      "network": "x",
+      "title": "İddia: Okyanus tabanında gizli laboratuvar (BURG şamandırası)",
+      "summary": "Paylaşıma göre Mile Zero açığındaki sarı BURG şamandırasından dalınca, paslı BURG Industries yapısının altından bir kapaktan gizli laboratuvara girilebiliyor. Aynı bölgeyle ilgili @hanjueeee/Enigma Gaming paylaşımı da \"gizli su altı kapağı\" diyor. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli laboratuvar",
+        "dalış",
+        "BURG",
+        "Mile Zero",
+        "underwater hatch",
+        "secret lab"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-13T10:31:47Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-millzaa-gubre-soygun",
+      "url": "https://x.com/Millzaatv_/status/2132175687947567265",
+      "author": "@Millzaatv_",
+      "network": "x",
+      "title": "İddia: Gübre kullanarak polis çekmeden mağaza soyma hilesi",
+      "summary": "Paylaşıma göre gübre kullanılarak herhangi bir mağaza polis dikkatini çekmeden soyulabiliyor. Video var; başka kaynakla doğrulanmadı, oyun güncellemesiyle kapatılmış olabilir.",
+      "category": "İpucu",
+      "tags": [
+        "hile",
+        "mağaza soygunu",
+        "gübre",
+        "polis",
+        "manure",
+        "store robbery"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-13T18:07:52Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-dro-sise-mesajlari",
+      "url": "https://x.com/DroMeta/status/2132441422620160337",
+      "author": "@DroMeta",
+      "network": "x",
+      "title": "İddia: 6 şişe mesajının gizemi çözüldü",
+      "summary": "Paylaşıma göre okyanusta altı gizli şişe, deniz dibinde mahsur kalan bir adamın hikâyesini anlatıyor ve sonu şaşırtıcıymış. Video var; ayrıntılar doğrulanmadı. Spoiler içerebilir.",
+      "category": "Easter Egg",
+      "tags": [
+        "şişe mesajları",
+        "gizem",
+        "okyanus",
+        "messages in a bottle",
+        "easter egg"
+      ],
+      "spoiler": "major",
+      "postedAt": "2026-12-14T11:43:48Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-valuetainment-new-york-2028",
+      "url": "https://x.com/valuetainment/status/2132508471463387154",
+      "author": "@valuetainment",
+      "network": "x",
+      "title": "İddia: Rockstar’ın 2028’de GTA 6’ya New York eklemesi söylentisi",
+      "summary": "Valuetainment, Rockstar’ın 2028’de GTA 6’ya New York’u ekleyebileceğini söyleyen bir söylentiyi paylaştı. Resmî açıklama yok; doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "söylenti",
+        "New York",
+        "genişleme",
+        "rumor",
+        "expansion",
+        "2028"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T16:10:14Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-cashout-liberty-city-online",
+      "url": "https://x.com/CASHOUTOVERMAN/status/2132485703540031802",
+      "author": "@CASHOUTOVERMAN",
+      "network": "x",
+      "title": "İddia: GTA 6 Online sızıntısında GTA 4 Liberty City haritası",
+      "summary": "Paylaşım, GTA 6 Online’a ait olduğu öne sürülen bir sızıntıda GTA 4’ün Liberty City haritasının göründüğünü iddia ediyor. Doğrulanmadı; sızıntı kaynağı belirsiz.",
+      "category": "Haber",
+      "tags": [
+        "Online",
+        "sızıntı",
+        "Liberty City",
+        "leak",
+        "GTA 4"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T14:39:46Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-sagci-turk-polis-modu",
+      "url": "https://x.com/sagcigazete/status/2132464527551668658",
+      "author": "@sagcigazete",
+      "network": "x",
+      "title": "Türk modcular GTA 6 için Türk polis aracı modu hazırladı",
+      "summary": "Sağcı Gazete’ye göre Türk modcular GTA 6 için Türk polis aracı modu yaptı. Paylaşımda video var; mod indirme bağlantısı verilmiyor.",
+      "category": "Türkçe",
+      "tags": [
+        "mod",
+        "polis",
+        "Türk modcular",
+        "police car mod",
+        "Türkçe"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T13:15:37Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-ali-silinen-icerik-arkadaslarla-takilmak",
+      "url": "https://x.com/ali_hld13/status/2132547183706853473",
+      "author": "@ali_hld13",
+      "network": "x",
+      "title": "GTA 6’da büyük ihtimalle silinen içerik: arkadaşlarla takılmak",
+      "summary": "Paylaşıma göre önceki ekran görüntülerinde Cal–Jason ve Cal–Donnie çeşitli aktivitelerde görülüyordu ama final oyunda bu aktiviteler yok; GTA 4 ve 5’te bulunuyordu. Yorum niteliğinde, doğrulanmadı.",
+      "category": "Türkçe",
+      "tags": [
+        "kesilen içerik",
+        "arkadaşlarla takılma",
+        "Cal",
+        "Jason",
+        "cut content",
+        "hangouts"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-14T18:44:04Z",
+      "checkedAt": "2026-12-14T20:04:36.257Z"
     }
   ]
 }
