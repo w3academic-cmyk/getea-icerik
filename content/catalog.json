@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 284,
-  "publishedAt": "2026-12-14T20:04:36.257Z",
+  "revision": 285,
+  "publishedAt": "2026-12-15T20:04:54.820Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -36435,6 +36435,193 @@
       "spoiler": "minor",
       "postedAt": "2026-12-14T18:44:04Z",
       "checkedAt": "2026-12-14T20:04:36.257Z"
+    },
+    {
+      "id": "x-dexerto-waink-in-public",
+      "url": "https://x.com/Dexerto/status/2132853302748483741",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "“WAiNK in Public”: oyundaki uygulama gerçek bir siteye dönüştü",
+      "summary": "Dexerto’ya göre yeni bir web sitesi GTA VI’daki WAiNK uygulamasını gerçekten kullanılabilir hâle getiriyor; site arabaları tarayıp “koleksiyona ekleme” imkânı veriyor. Resmî Rockstar yapımı değil, hayran projesi.",
+      "category": "Haber",
+      "tags": [
+        "WAiNK",
+        "telefon",
+        "uygulama",
+        "araç koleksiyonu",
+        "hayran projesi",
+        "phone app",
+        "car scan"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T15:00:28.530Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-dexerto-xbox-yanlis-yasak",
+      "url": "https://x.com/Dexerto/status/2132438005872820657",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "Xbox, Bölüm 2’yi bitiren oyunculara yanlışlıkla yasak getirdiğini kabul etti",
+      "summary": "Dexerto’ya göre Xbox, “Tits, Ass, Drug Money” başarımını alan bazı oyuncuların küfür filtresi yüzünden hatalı biçimde yasaklandığını itiraf etti. Ayrıntılı düzeltme süreci paylaşımda yok.",
+      "category": "Haber",
+      "tags": [
+        "Xbox",
+        "yasak",
+        "ban",
+        "başarım",
+        "achievement",
+        "Bölüm 2",
+        "Chapter 2",
+        "hata"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T11:30:14.039Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-dexerto-florida-soygun",
+      "url": "https://x.com/Dexerto/status/2132596638698942539",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "Florida’da GTA 6 suçlarını gerçekte tekrarlayan adam tutuklandı",
+      "summary": "Dexerto’ya göre Felix Canizales, oyunda banka soyup araba çalarak para kazandığı için “fakir olmaktan bıktığını” söylemiş ve polis kovalarken hâlâ oyunda olduğunu sanmış. İddia haber kaynağına aittir, doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "Florida",
+        "tutuklama",
+        "arrest",
+        "gerçek hayat",
+        "banka soygunu",
+        "Dexerto"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T22:00:35.052Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-shitpostrock-geyik-yapisik-bomba",
+      "url": "https://x.com/ShitpostRock/status/2132357165621158322",
+      "author": "@ShitpostRock",
+      "network": "x",
+      "title": "Gece kulübünde geyik leşine yapışkan bomba yapıştırıp insan öldürme numarası",
+      "summary": "Paylaşıma göre bir oyuncu, ölü geyik leşlerine yapışkan bomba yerleştirip gece kulübündeki NPC’leri öldürmeyi başardı. Video paylaşımı; yöntem resmî olarak doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "geyik",
+        "yapışkan bomba",
+        "sticky bomb",
+        "gece kulübü",
+        "nightclub",
+        "sistem",
+        "fizik",
+        "deer"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T06:09:00.221Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-lunchandvr-erken-vr",
+      "url": "https://x.com/LunchAndVR/status/2132520783746679229",
+      "author": "@LunchAndVR",
+      "network": "x",
+      "title": "Gayriresmî erken GTA 6 VR denemesi: hareket kontrolcüleriyle",
+      "summary": "LunchAndVR çok erken bir GTA 6 VR yapısını hareket kontrolcüleriyle gösterdi. Bu, Rockstar’dan değil hayran/mod çalışmasıdır; resmî VR desteği duyurulmadı.",
+      "category": "Haber",
+      "tags": [
+        "VR",
+        "sanal gerçeklik",
+        "mod",
+        "hareket kontrolü",
+        "motion controls",
+        "gayriresmî"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T16:59:09.822Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-themg3d-askeri-ust-asker-diyalogu",
+      "url": "https://x.com/TheMG3D/status/2132379517843128815",
+      "author": "@TheMG3D",
+      "network": "x",
+      "title": "Askerî üsteki asker GTA V’deki üsse gönderme yapıyor",
+      "summary": "Paylaşıma göre üstteki bir asker, oyuncuların GTA V’deki askerî üste çit üzerinden araç uçurmasına ve arkadaşının orada denizaşırı görevlerden fazla çatışma gördüğüne dair konuşuyor. Küçük bir Easter egg.",
+      "category": "Easter Egg",
+      "tags": [
+        "askeri üs",
+        "Fort Zancudo",
+        "GTA V",
+        "diyalog",
+        "Easter egg",
+        "military base",
+        "NPC"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T07:37:49.406Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-demarke-cj-here-we-go-again",
+      "url": "https://x.com/demarkegaming/status/2132897588701811031",
+      "author": "@demarkegaming",
+      "network": "x",
+      "title": "CJ’in “Ah shit, here we go again” repliğine gönderme",
+      "summary": "De Marke Gaming’e göre GTA 6’da San Andreas’ın CJ’inin ikonik “Ah shit, here we go again” repliğine yapılmış bir gönderme var. Konumu paylaşımda belirtilmemiş; NikTek videosuna dayanıyor.",
+      "category": "Easter Egg",
+      "tags": [
+        "CJ",
+        "San Andreas",
+        "replik",
+        "gönderme",
+        "Easter egg",
+        "Türkçe",
+        "here we go again"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T17:56:27.124Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-skuza-vodka-v074-pc-port",
+      "url": "https://x.com/buckberi/status/2132770947698442631",
+      "author": "@buckberi",
+      "network": "x",
+      "title": "Gayriresmî “VODKA” PC portu v0.7.4: Reflex desteği ve yağmur düzeltmesi",
+      "summary": "Paylaşıma göre hayran yapımı VODKA PC portunun 0.7.4 sürümü CPU/akış/ses iyileştirmesi, yağmur düzeltmesi ve NVIDIA Reflex desteği getiriyor. Rockstar’ın resmî PC sürümü yok; bağlantı verilmez, yalnızca haber olarak izlenir. Doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "VODKA",
+        "PC port",
+        "gayriresmî",
+        "Reflex",
+        "performans",
+        "unofficial"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T09:33:13.556Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-demarke-silah-susturucu",
+      "url": "https://x.com/demarkegaming/status/2132805672295399775",
+      "author": "@demarkegaming",
+      "network": "x",
+      "title": "Susturucu istenildiği zaman silahtan çıkarılabiliyor",
+      "summary": "De Marke Gaming’e göre GTA 6’da silahtaki susturucuyu dilediğiniz zaman takıp çıkarabiliyorsunuz (Synth Potato videosuna dayanıyor). Menüden mi kısayoldan mı yapıldığı belirtilmemiş.",
+      "category": "Silah",
+      "tags": [
+        "susturucu",
+        "suppressor",
+        "silah",
+        "ipucu",
+        "Türkçe",
+        "Synth Potato"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T11:51:12.545Z",
+      "checkedAt": "2026-12-15T20:04:54.820Z"
     }
   ]
 }
