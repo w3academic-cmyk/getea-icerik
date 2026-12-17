@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 285,
-  "publishedAt": "2026-12-15T20:04:54.820Z",
+  "revision": 286,
+  "publishedAt": "2026-12-17T20:04:13.730Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -36622,6 +36622,337 @@
       "spoiler": "none",
       "postedAt": "2026-12-15T11:51:12.545Z",
       "checkedAt": "2026-12-15T20:04:54.820Z"
+    },
+    {
+      "id": "x-itsollms-772300",
+      "url": "https://x.com/ItsOllMS/status/2133598473945772300",
+      "author": "@ItsOllMS",
+      "network": "x",
+      "title": "Yeni 'solo' para çoğaltma hilesi iddiası",
+      "summary": "Paylaşıma göre yalnızca bir stash çantası ve bir merdivenle tek başına para çoğaltma hilesi yapılabiliyor. Videodaki yöntem doğrulanmadı; hile listeleri yama ile kapanabilir.",
+      "category": "Hata",
+      "tags": [
+        "para hilesi",
+        "money glitch",
+        "duplication",
+        "çoğaltma",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T16:21:31.188Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-drometa-892000",
+      "url": "https://x.com/DroMeta/status/2133497855448892000",
+      "author": "@DroMeta",
+      "network": "x",
+      "title": "Çoğaltma ile sonsuz para hilesi iddiası",
+      "summary": "Paylaşıma göre bir duffle bag, merdiven, mücevher, işaretli banknotlar ve uyuşturucuyla para çoğaltılabiliyor. Doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "para hilesi",
+        "money glitch",
+        "duplication",
+        "duffle bag",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T09:41:41.869Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-bspgamin-904000",
+      "url": "https://x.com/BSPGamin/status/2133370622025904000",
+      "author": "@BSPGamin",
+      "network": "x",
+      "title": "'OG van' yöntemiyle yeni sonsuz para hilesi iddiası",
+      "summary": "Paylaşımda 'OG VAN' yöntemiyle yeni bir sonsuz para hilesi bulunduğu öne sürülüyor. Doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "para hilesi",
+        "money glitch",
+        "van",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T01:16:07.057Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-enigmagamingx-421500",
+      "url": "https://x.com/EnigmaGamingX/status/2133443842846421500",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "Pay 'n' Spray hatasıyla tank edinme",
+      "summary": "Paylaşıma göre Pay 'n' Spray hatası kullanılarak tank alınabiliyor. Ayrıntılar videoda; doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "tank",
+        "pay n spray",
+        "glitch",
+        "hata"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T06:07:04.261Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-themalickwrld-426800",
+      "url": "https://x.com/Themalickwrld/status/2133161726044426800",
+      "author": "@Themalickwrld",
+      "network": "x",
+      "title": "Hata ile tank kendi adına tescil edilmiş",
+      "summary": "Bir oyuncunun çok çılgın bir hata sayesinde tankı kendi adına tescil ettirdiği paylaşıldı. Başka bir paylaşımda aynı yöntemle bir Airgator Airboat 09 da tescil edilmiş (2133508978676044133).",
+      "category": "Hata",
+      "tags": [
+        "tank",
+        "tescil",
+        "registration",
+        "glitch",
+        "Airgator"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T11:26:02.374Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-hiddeningta6-601500",
+      "url": "https://x.com/HiddenInGTA6/status/2133034386874601500",
+      "author": "@HiddenInGTA6",
+      "network": "x",
+      "title": "Tuvalette gizli 100.000 dolar",
+      "summary": "Paylaşıma göre tuvalette 100.000 dolar saklı. Konum belirtilmemiş; doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "gizli para",
+        "hidden cash",
+        "tuvalet",
+        "$100,000"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T03:00:02.350Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-mrabbeetim-295600",
+      "url": "https://x.com/MrAbbeetim/status/2133253603406295600",
+      "author": "@MrAbbeetim",
+      "network": "x",
+      "title": "Millport'ta gizli ATM'li konteyner",
+      "summary": "Paylaşıma göre Millport'ta güvenliksiz bir evin bahçesindeki konteynerde bol nakit dolu gizli ATM'ler var.",
+      "category": "Gizli",
+      "tags": [
+        "Millport",
+        "konteyner",
+        "ATM",
+        "nakit",
+        "hidden"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T17:31:07.644Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-mrabbeetim-465200",
+      "url": "https://x.com/MrAbbeetim/status/2132734401255465200",
+      "author": "@MrAbbeetim",
+      "network": "x",
+      "title": "Tommy Vercetti'nin gizli zulası",
+      "summary": "Paylaşıma göre Tommy Vercetti'nin terk edilmiş evinin arkasında gizli bir zula var. Konum: Starfish Island.",
+      "category": "Easter Egg",
+      "tags": [
+        "Tommy Vercetti",
+        "Starfish Island",
+        "zula",
+        "stash",
+        "easter egg"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T07:08:00.205Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-theesupervegeta-328800",
+      "url": "https://x.com/theeSuperVegeta/status/2133240464027328800",
+      "author": "@theeSuperVegeta",
+      "network": "x",
+      "title": "Gizli laboratuvarda kalıcı azami can artışı",
+      "summary": "Paylaşıma göre gizli bir laboratuvarda kalıcı olarak azami can artırılabiliyor. Konum paylaşımda yok; doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "max health",
+        "can",
+        "laboratuvar",
+        "secret lab"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T16:38:54.972Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-millzaatv_-505200",
+      "url": "https://x.com/Millzaatv_/status/2132617690942505200",
+      "author": "@Millzaatv_",
+      "network": "x",
+      "title": "Easter egg ile nadir Gentrifier Comet",
+      "summary": "Paylaşıma göre bir easter egg nadir bir Gentrifier Comet açıyor: takip cihazı ve alarmı yok, 15.000 dolara satılabiliyor veya saklanabiliyor.",
+      "category": "Araç",
+      "tags": [
+        "Gentrifier Comet",
+        "araç",
+        "easter egg",
+        "vehicle"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-14T23:24:14.298Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-xgarbett-516000",
+      "url": "https://x.com/xGarbett/status/2133250941583516000",
+      "author": "@xGarbett",
+      "network": "x",
+      "title": "Gizli Geleceğe Dönüş easter egg'i ve arabası",
+      "summary": "Paylaşıma göre oyunda gizli bir Geleceğe Dönüş (Back to the Future) göndermesi ve araba var.",
+      "category": "Easter Egg",
+      "tags": [
+        "Back to the Future",
+        "Geleceğe Dönüş",
+        "easter egg",
+        "araç"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T17:20:33.016Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-xgarbett-473700",
+      "url": "https://x.com/xGarbett/status/2133235471178473700",
+      "author": "@xGarbett",
+      "network": "x",
+      "title": "Port Gellhorn'da karavan üstünde gizli mini golf",
+      "summary": "Paylaşıma göre Port Gellhorn'daki bir karavanın tepesinde gizli bir mini golf sahası var.",
+      "category": "Gizli",
+      "tags": [
+        "Port Gellhorn",
+        "mini golf",
+        "karavan",
+        "secret",
+        "easter egg"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T16:19:04.584Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-enigmagamingx-937200",
+      "url": "https://x.com/EnigmaGamingX/status/2133489924745937200",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "Raul'un tabancası ve arabası nerede?",
+      "summary": "Paylaşımda Raul'un tabancası, arabası ve diğer gizli ödüllerin haritada işaretli yeri gösteriliyor. Ayrıntılar videoda.",
+      "category": "İpucu",
+      "tags": [
+        "Raul",
+        "tabanca",
+        "silah",
+        "harita",
+        "location"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T09:10:11.042Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-dexerto-517800",
+      "url": "https://x.com/Dexerto/status/2133593350653517800",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "İddia: Tom Hardy GTA 6 yüzünden MobLand çekimini aksatıyor",
+      "summary": "Haberlere göre Tom Hardy oyuna takıntılı ve görevleri bitirirken ekibi bekletiyor. Raporlara dayanan iddia; resmî teyit yok.",
+      "category": "Haber",
+      "tags": [
+        "Tom Hardy",
+        "MobLand",
+        "haber",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T16:01:09.700Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-heyrooksy-141600",
+      "url": "https://x.com/heyrooksy/status/2132929875275141600",
+      "author": "@heyrooksy",
+      "network": "x",
+      "title": "Sızıntı iddiası: Online'da eviniz basılabilecek",
+      "summary": "Sızıntılara dayandırılan paylaşıma göre GTA 6 Online'da mülkler (kasa, garaj, araçlar) basılabilir olacak. Doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "GTA Online",
+        "mülk",
+        "raid",
+        "sızıntı",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T20:04:44.843Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-samiirrv2-970300",
+      "url": "https://x.com/Samiirrv2/status/2133442713743970300",
+      "author": "@Samiirrv2",
+      "network": "x",
+      "title": "PC portu karşılaştırması: VODKA ve LMB",
+      "summary": "Bir oyuncu 30 saatlik denemenin ardından LMB'nin takılmasız ve daha akıcı olduğunu, PS5 Pro modunda görsellerin daha iyi olduğunu söyledi. Gayriresmî PC portu haberidir; bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "PC portu",
+        "VODKA",
+        "LMB",
+        "gayriresmi",
+        "performans"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T06:02:35.062Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-thecanadiangtr-619000",
+      "url": "https://x.com/TheCanadianGTR/status/2133402078911619000",
+      "author": "@TheCanadianGTR",
+      "network": "x",
+      "title": "GTA 6 ve GTA 5 araç modelleri arasında 13 yıl fark",
+      "summary": "Paylaşımda iki oyunun araç modelleri karşılaştırılıyor.",
+      "category": "Araç",
+      "tags": [
+        "araç modelleri",
+        "GTA 5",
+        "karşılaştırma",
+        "grafik"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T03:21:06.963Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-umang2110-456000",
+      "url": "https://x.com/Umang2110/status/2132656895991456000",
+      "author": "@Umang2110",
+      "network": "x",
+      "title": "Harita paylaşımı: 'GTA 6 oyuncuları, sonra teşekkür edersiniz'",
+      "summary": "Paylaşım bir harita görseli içeriyor; içeriği doğrulanmadı, ayrıntı çıkarılamadı.",
+      "category": "Haber",
+      "tags": [
+        "harita",
+        "map"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-15T02:00:01.510Z",
+      "checkedAt": "2026-12-17T20:04:13.730Z"
     }
   ]
 }
