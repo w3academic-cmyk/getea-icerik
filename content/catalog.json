@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 286,
-  "publishedAt": "2026-12-17T20:04:13.730Z",
+  "revision": 287,
+  "publishedAt": "2026-12-19T21:25:11.521Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -36953,6 +36953,157 @@
       "spoiler": "none",
       "postedAt": "2026-12-15T02:00:01.510Z",
       "checkedAt": "2026-12-17T20:04:13.730Z"
+    },
+    {
+      "id": "x-enigma-kargo-gemisi-ada",
+      "url": "https://x.com/EnigmaGamingX/status/2134340488203530264",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Kargo gemisinde gizli ada ipucu",
+      "summary": "Paylaşıma göre bir kargo gemisinin üzerinde gizli bir adaya işaret eden bir ipucu var; paylaşan kişi konumları videoda işaretlediğini söylüyor. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli ada",
+        "kargo gemisi",
+        "secret island",
+        "cargo ship",
+        "ipucu"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-19T17:30:01.173Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-enigma-ucak-kazasi-not",
+      "url": "https://x.com/EnigmaGamingX/status/2133799537101975805",
+      "author": "@EnigmaGamingX",
+      "network": "x",
+      "title": "İddia: Düşmüş uçak, ceset ve gizemli not",
+      "summary": "Paylaşana göre düşmüş bir uçağın yakınında bir ceset ve olay yerinde bırakılmış gizemli bir not bulunuyor; tam konum videoda işaretli. Doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "uçak kazası",
+        "not",
+        "plane crash",
+        "secret note",
+        "gizem"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-18T05:40:28.380Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-ollms-cuval-cogaltma-glitch",
+      "url": "https://x.com/ItsOllMS/status/2133598473945772272",
+      "author": "@ItsOllMS",
+      "network": "x",
+      "title": "İddia: Tek kişilik sınırsız para çuvalı çoğaltma hatası",
+      "summary": "Paylaşıma göre yalnızca oyuncu, bir saklama çantası ve bir merdiven kullanılarak tek başına yapılabilen yeni bir para çuvalı çoğaltma hatası var. Doğrulanmadı; hatalar yama ile kapatılabilir.",
+      "category": "Hata",
+      "tags": [
+        "glitch",
+        "para",
+        "çoğaltma",
+        "duplication",
+        "money bag",
+        "merdiven"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T16:21:31.188Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-mamozziee-ozel-arac-modu",
+      "url": "https://x.com/Mamozziee/status/2133715755762086035",
+      "author": "@Mamozziee",
+      "network": "x",
+      "title": "Haber: Özel araç ekleme modu erken beta'da",
+      "summary": "Paylaşıma göre yeni bir mod, GLB/glTF araç modellerini oyuna eklemeye izin veriyor ve orijinal araçların yerine geçmiyor. Erken beta aşamasında; resmî değil.",
+      "category": "Araç",
+      "tags": [
+        "mod",
+        "araç",
+        "custom vehicles",
+        "glTF",
+        "beta"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-18T00:07:33.352Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-versashotz-spiderman-modu",
+      "url": "https://x.com/versashotz/status/2133684716309979214",
+      "author": "@versashotz",
+      "network": "x",
+      "title": "Haber: Lucia'yı Spider-Man'e çeviren mod videosu",
+      "summary": "Paylaşılan videoda Lucia'nın Spider-Man benzeri hareketlerle oynandığı bir mod gösteriliyor. Resmî değil, topluluk modu.",
+      "category": "Haber",
+      "tags": [
+        "mod",
+        "Lucia",
+        "Spider-Man",
+        "topluluk"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-17T22:04:12.970Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-gtaclipper-emlak-modu",
+      "url": "https://x.com/GTAClipperLive/status/2133349639449628958",
+      "author": "@GTAClipperLive",
+      "network": "x",
+      "title": "Haber: Mülk satın alma ve özelleştirme modu",
+      "summary": "Paylaşıma göre yeni bir mod, oyunda mülk satın almayı ve özelleştirmeyi mümkün kılıyor. Resmî değil, topluluk modu.",
+      "category": "Haber",
+      "tags": [
+        "mod",
+        "mülk",
+        "property",
+        "özelleştirme"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-16T23:52:44.421Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-hanjue-vodka-080",
+      "url": "https://x.com/hanjueeee/status/2134205588242301302",
+      "author": "@hanjueeee",
+      "network": "x",
+      "title": "Haber: Gayriresmî PC portu VODKA v0.8.0 yayınlandı",
+      "summary": "Paylaşıma göre gayriresmî PC portu VODKA v0.8.0, 'PS5 Pro' grafik profili ve iyileştirilmiş CPU kullanımı getirdi. Başka paylaşımlar kısa süre sonra 0.8.1 düzeltmesinden söz ediyor. Resmî bir PC sürümü duyurulmadı; bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "PC",
+        "VODKA",
+        "port",
+        "gayriresmî",
+        "performans",
+        "v0.8.0"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-19T08:33:58.516Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-its-faid-kayip-kisiler",
+      "url": "https://x.com/Its_Faid/status/2133636550701535590",
+      "author": "@Its_Faid",
+      "network": "x",
+      "title": "Rehber paylaşımı: Kayıp kişilerin yerleri",
+      "summary": "Paylaşım, oyundaki tüm kayıp kişilerin nerede bulunacağını anlattığını söylüyor; ayrıntı görselde ve doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "kayıp kişiler",
+        "missing people",
+        "rehber",
+        "konum"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-17T18:52:49.394Z",
+      "checkedAt": "2026-12-19T21:25:11.521Z"
     }
   ]
 }
