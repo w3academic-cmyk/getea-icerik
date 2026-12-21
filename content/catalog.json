@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 288,
-  "publishedAt": "2026-12-21T01:39:12.611Z",
+  "revision": 289,
+  "publishedAt": "2026-12-21T18:47:31.477Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -37238,6 +37238,208 @@
       "spoiler": "none",
       "postedAt": "2026-12-20T07:45:00Z",
       "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-dexerto-hikaye-tamamlama",
+      "url": "https://x.com/Dexerto/status/2135012571342131452",
+      "author": "@Dexerto",
+      "network": "x",
+      "title": "Oyuncuların yaklaşık %90'ı lansmandan bir ay sonra hikâyeyi bitirmedi",
+      "summary": "Dexerto'nun aktardığına göre PlayStation ve Xbox'ta oyuncuların yaklaşık %11'i son göreve ulaştı; yalnızca %28'i 3. Bölüm'ü bitirdi. Rakamlar paylaşımdaki özetten alındı, ham veri bağlantısı yok.",
+      "category": "Haber",
+      "tags": [
+        "istatistik",
+        "statistics",
+        "hikaye",
+        "story",
+        "tamamlama",
+        "completion",
+        "Dexerto"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-21T14:00:38.280Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-voidforc-400bin-dolar",
+      "url": "https://x.com/Void_Forc/status/2134925675932860893",
+      "author": "@Void_Forc",
+      "network": "x",
+      "title": "İddia: Tek noktada 400.000 $ kazandıran konum videosu",
+      "summary": "Paylaşıma göre bir oyuncu GTA 6'da 400.000 $ kazanılan bir konum paylaştı; konum metinde verilmiyor, yalnızca videoda. Doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "para",
+        "money",
+        "konum",
+        "location",
+        "400000",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T08:15:20.800Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-mansour-black-eagle-konum",
+      "url": "https://x.com/__mansour__8/status/2134941095809138892",
+      "author": "@__mansour__8",
+      "network": "x",
+      "title": "Susturuculu Black Eagle M306 keskin nişancı tüfeği bir konumda bedava",
+      "summary": "Paylaşım, Black Eagle M306'nın susturucuyla birlikte haritadaki belirli bir noktada ücretsiz alınabildiğini söylüyor (konum videoda). Doğrulanmadı.",
+      "category": "Silah",
+      "tags": [
+        "Black Eagle",
+        "M306",
+        "sniper",
+        "keskin nişancı",
+        "susturucu",
+        "suppressor",
+        "silah konumu"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T09:16:37.185Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-pratt-hellcat-durango",
+      "url": "https://x.com/PrattPlayz/status/2134851765937799613",
+      "author": "@PrattPlayz",
+      "network": "x",
+      "title": "Nadir Hellcat Durango (şeffaf stop lambalı) nasıl alınır",
+      "summary": "Video rehberi, şeffaf stop lambalı nadir Hellcat Durango'nun nasıl elde edileceğini gösteriyor. Ayrıntılar videoda; metinde adım yok.",
+      "category": "Araç",
+      "tags": [
+        "Durango",
+        "Hellcat",
+        "nadir araç",
+        "rare vehicle",
+        "stop lambası"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T03:21:39.284Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-darkcedd-kasa-polissiz",
+      "url": "https://x.com/DarkCedd/status/2134886834182443168",
+      "author": "@DarkCedd",
+      "network": "x",
+      "title": "Kasa açmada polissiz ve arananlı kalmadan teknik",
+      "summary": "Paylaşıma göre bir oyuncu, kasayı polis çağırmadan ve arama seviyesi almadan açmanın bir yolunu buldu. Yöntem videoda; doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "kasa",
+        "safe",
+        "heist",
+        "soygun",
+        "polis",
+        "wanted"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T05:41:00.205Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-scooterbros-easter-egg-listesi",
+      "url": "https://x.com/ScooterBrosGTA/status/2135004231199588734",
+      "author": "@ScooterBrosGTA",
+      "network": "x",
+      "title": "Önceki GTA ve Red Dead göndermeleri: şimdiye dek bulunan easter egg listesi",
+      "summary": "Liste, GTA III'ten Banshee'li showroom, Capital Offense kupası ve orijinal çağrı cihazı sesi gibi göndermeleri sayıyor. Tam liste paylaşımın içinde.",
+      "category": "Easter Egg",
+      "tags": [
+        "easter egg",
+        "GTA III",
+        "Red Dead",
+        "gönderme",
+        "reference",
+        "Banshee"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T13:27:29.835Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-psix-202-kopru-rotasi",
+      "url": "https://x.com/xx_psix/status/2134861124868677987",
+      "author": "@xx_psix",
+      "network": "x",
+      "title": "202 köprüyü 71 dakikada gezen uçuş rotası",
+      "summary": "Paylaşıma göre 202 köprünün tamamını kapsayan, yaklaşık 118 mil ve 32 demiryolu köprüsü içeren bir uçuş rotası var. Rota görseli paylaşımda. Doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "köprü",
+        "bridges",
+        "202",
+        "uçuş",
+        "rota",
+        "koleksiyon",
+        "collectibles"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T03:58:50.627Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-millzaa-giyim-magazasi-kasalar",
+      "url": "https://x.com/Millzaatv_/status/2135018748226740730",
+      "author": "@Millzaatv_",
+      "network": "x",
+      "title": "Giyim mağazasında birden fazla gizli kasa ve koleksiyon kartı",
+      "summary": "Paylaşım, bir giyim mağazasında çok sayıda kasa, nadir koleksiyon kartı ve 20.000 $'dan fazla ganimet bulunduğunu söylüyor (konum videoda). Doğrulanmadı.",
+      "category": "İpucu",
+      "tags": [
+        "giyim mağazası",
+        "clothing store",
+        "kasa",
+        "safe",
+        "koleksiyon kartı",
+        "collectible cards",
+        "ganimet"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T14:25:10.964Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-kultur-niko-5-bolum-iddia",
+      "url": "https://x.com/Kulturlesite_/status/2134921917597442104",
+      "author": "@Kulturlesite_",
+      "network": "x",
+      "title": "İddia: Ocak 2027'de Niko Bellic odaklı 5 yeni hikâye bölümü",
+      "summary": "Paylaşım, GTA VI'ya Ocak 2027'de Niko Bellic'in anlatıldığı 5 yeni bölüm gelebileceğini öne sürüyor. Kaynak veya Rockstar açıklaması yok; doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "Niko Bellic",
+        "DLC",
+        "iddia",
+        "rumor",
+        "yeni bölüm",
+        "2027"
+      ],
+      "spoiler": "major",
+      "postedAt": "2026-12-21T08:00:24.743Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-vodka-090-stutter",
+      "url": "https://x.com/Gooslyy/status/2135011956666884573",
+      "author": "@Gooslyy",
+      "network": "x",
+      "title": "VODKA 0.9.0 gayriresmî PC portunda takılma karelerini %22'den %1'e indirdi",
+      "summary": "Paylaşımdaki ölçümlere göre bisiklette takılma kareleri %22,6'dan %1,0'a düştü; kare hızı düzenleyici ve NVIDIA titreme düzeltmeleri eklendi, gece kulübünde 0,01% düşükleri ise geriledi. Gayriresmî porta dair yalnızca haber; bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "VODKA",
+        "PC port",
+        "gayriresmî",
+        "performans",
+        "FPS"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T13:58:11.730Z",
+      "checkedAt": "2026-12-21T18:47:31.477Z"
     }
   ]
 }
