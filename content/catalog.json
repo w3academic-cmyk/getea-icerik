@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 287,
-  "publishedAt": "2026-12-19T21:25:11.521Z",
+  "revision": 288,
+  "publishedAt": "2026-12-21T01:39:12.611Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -37104,6 +37104,140 @@
       "spoiler": "minor",
       "postedAt": "2026-12-17T18:52:49.394Z",
       "checkedAt": "2026-12-19T21:25:11.521Z"
+    },
+    {
+      "id": "x-plenty888-tomas-modu",
+      "url": "https://x.com/plenty888/status/2134515110630793596",
+      "author": "@plenty888",
+      "network": "x",
+      "title": "Gayriresmî PC portunda Tomas olarak oynama modu (video)",
+      "summary": "Paylaşım, gayriresmî PC portunda Tomas olarak oynandığını gösteren bir video içeriyor; 79 binden fazla beğeni aldı. Başka paylaşımlar Lucia ve Jason'ın oğlu için de benzer modlardan söz ediyor, doğrulanmadı. Mod resmî değildir, bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "PC portu",
+        "mod",
+        "Tomas",
+        "oynanabilir karakter",
+        "unofficial port",
+        "playable character"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-20T09:12:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-mathyalexiss-2gb-vram",
+      "url": "https://x.com/Mathyalexiss/status/2134316982153474159",
+      "author": "@Mathyalexiss",
+      "network": "x",
+      "title": "Gayriresmî portla 2 GB VRAM'de GTA 6 denemesi (video)",
+      "summary": "Paylaşım, oyunun gayriresmî PC portuyla 2 GB VRAM'li bir bilgisayarda çalıştığını gösteren oynanış videosu içeriyor. Başka bir hesap bunu 'az da olsa oynanabilir' diye yorumluyor. Performans iddiası doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "PC portu",
+        "VRAM",
+        "performans",
+        "düşük sistem",
+        "unofficial port",
+        "low spec"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-19T20:00:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-johnporkonnat-vodka-81-performans",
+      "url": "https://x.com/johnporkonnat/status/2134456053794508990",
+      "author": "@johnporkonnat",
+      "network": "x",
+      "title": "VODKA 8.1: RTX 4060'ta yaklaşık 30 FPS iddiası",
+      "summary": "Paylaşıma göre gayriresmî VODKA 8.1 portu RTX 4060 (8 GB VRAM) ve 16 GB DDR4 RAM ile yaklaşık 30 FPS'te stabil çalışıyor. Kullanıcı beyanıdır, doğrulanmadı; port resmî değildir, bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "VODKA",
+        "PC portu",
+        "RTX 4060",
+        "FPS",
+        "performans",
+        "unofficial port"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-20T05:00:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-maximlevoshin-nadir-araclar",
+      "url": "https://x.com/MaximLevoshin/status/2134132566458564771",
+      "author": "@MaximLevoshin",
+      "network": "x",
+      "title": "Rehber paylaşımı: En nadir araçlar ve nasıl bulunur",
+      "summary": "Paylaşım, oyundaki en nadir araçları ve bulunma yollarını anlattığını söylüyor; ayrıntı görselde ve doğrulanmadı.",
+      "category": "Araç",
+      "tags": [
+        "nadir araç",
+        "rare cars",
+        "rehber",
+        "konum"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-19T13:00:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-synthpotato-bisiklet-yarislari",
+      "url": "https://x.com/SynthPotato/status/2134692722942623871",
+      "author": "@SynthPotato",
+      "network": "x",
+      "title": "Bisiklet yarışlarında rakipleri bisikletten tekmeleme taktiği",
+      "summary": "Paylaşıma göre bisiklet yarışlarında yapay zekânın hız dengelemesi (rubberbanding), rakipleri bisikletlerinden tekmeleyerek cezalandırılabiliyor ve oyun buna izin veriyor. Tek kullanıcı beyanı.",
+      "category": "İpucu",
+      "tags": [
+        "bisiklet yarışı",
+        "bike race",
+        "rubberbanding",
+        "ipucu",
+        "tip"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-21T01:00:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-kogetu-oynatilabilir-kopr-",
+      "url": "https://x.com/Kogetu_game/status/2134490917872845242",
+      "author": "@Kogetu_game",
+      "network": "x",
+      "title": "Köprüleri kendin hareket ettirebilirsin (video)",
+      "summary": "Japonca paylaşım, oyunda köprülerin oyuncu tarafından hareket ettirilebildiğini gösteren kısa bir video içeriyor. Nasıl yapıldığı videoda; doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "köprü",
+        "bridge",
+        "etkileşim",
+        "gizli",
+        "hidden"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-20T07:00:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
+    },
+    {
+      "id": "x-booga-gizli-noktalar",
+      "url": "https://x.com/__booga_b_/status/2134502804282851838",
+      "author": "@__booga_b_",
+      "network": "x",
+      "title": "Oyuncuların fark etmeden geçtiği gizli noktalar (video)",
+      "summary": "Paylaşım, oyuncuların farkında olmadan yanından geçtiği gizli bir noktayı gösteren video içeriyor; yer belirtilmiyor, doğrulanmadı.",
+      "category": "Gizli",
+      "tags": [
+        "gizli yer",
+        "hidden spot",
+        "keşif",
+        "video"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-20T07:45:00Z",
+      "checkedAt": "2026-12-21T01:39:12.611Z"
     }
   ]
 }
