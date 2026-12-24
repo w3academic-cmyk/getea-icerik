@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 289,
-  "publishedAt": "2026-12-21T18:47:31.477Z",
+  "revision": 290,
+  "publishedAt": "2026-12-24T18:04:03.367Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -37440,6 +37440,85 @@
       "spoiler": "none",
       "postedAt": "2026-12-21T13:58:11.730Z",
       "checkedAt": "2026-12-21T18:47:31.477Z"
+    },
+    {
+      "id": "x-pc-port-2441-repo-iddia",
+      "url": "https://x.com/GTAVI_mana/status/2135674556299813255",
+      "author": "@GTAVI_mana",
+      "network": "x",
+      "title": "İddia: Take-Two 2.441 gayriresmî PC port deposunu GitHub'dan sildirdi",
+      "summary": "Paylaşıma göre Take-Two'nun hukuk ekibi GitHub'daki 2.441 gayriresmî PC port deposunu kaldırttı ve 'süren soruşturma' uyarısı yaptı; geliştirici projeyi kendi sunucusuna taşımış. Doğrulanmadı; gayriresmî port yalnızca haber, bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "PC port",
+        "gayriresmî",
+        "Take-Two",
+        "GitHub",
+        "telif",
+        "iddia",
+        "unofficial port"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-23T09:51:07.793Z",
+      "checkedAt": "2026-12-24T18:04:03.367Z"
+    },
+    {
+      "id": "x-kesilmis-gorev-tekrar-oynatma",
+      "url": "https://x.com/Speclizer_/status/2135827500819255385",
+      "author": "@Speclizer_",
+      "network": "x",
+      "title": "İddia: GTA 6'da kesilmiş 'görev tekrar oynatma' özelliği videoda gösterildi",
+      "summary": "Paylaşımda, oyundan kesilen görev tekrar oynatma özelliğinin görüntüsü var; paylaşan Rockstar'ın hikâyeyle çeliştiği için bunu yama ile açmayı planlamadığını düşündüğünü söylüyor. Doğrulanmadı.",
+      "category": "Görev",
+      "tags": [
+        "görev tekrarı",
+        "kesilmiş içerik",
+        "cut content",
+        "mission replay",
+        "iddia"
+      ],
+      "spoiler": "minor",
+      "postedAt": "2026-12-23T19:58:52.608Z",
+      "checkedAt": "2026-12-24T18:04:03.367Z"
+    },
+    {
+      "id": "x-bursa-haritasi-modu",
+      "url": "https://x.com/erdemfelan/status/2135449193821180111",
+      "author": "@erdemfelan",
+      "network": "x",
+      "title": "Bir yayıncı yapay zekâ yardımıyla GTA 6'ya Bursa (Özlüce) haritası ekledi",
+      "summary": "Yayıncı oyunda Özlüce mahallesini gezdiriyor, yapılacak çok iş olduğunu ve sonra İstanbul'u yapabileceğini söylüyor. Topluluk modu, resmî değil.",
+      "category": "Türkçe",
+      "tags": [
+        "mod",
+        "Bursa",
+        "Özlüce",
+        "harita modu",
+        "Türkçe",
+        "fan map"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-22T18:55:37.191Z",
+      "checkedAt": "2026-12-24T18:04:03.367Z"
+    },
+    {
+      "id": "x-spotify-radyo-modu",
+      "url": "https://x.com/Mamozziee/status/2135848784500588638",
+      "author": "@Mamozziee",
+      "network": "x",
+      "title": "Moderler araç radyosuna Spotify bağladı",
+      "summary": "Paylaşımdaki videoya göre bir mod, GTA 6'daki araç radyosunda Spotify çalmayı sağlıyor. Topluluk modu; bağlantı verilmez.",
+      "category": "Radyo",
+      "tags": [
+        "radyo",
+        "Spotify",
+        "mod",
+        "radio",
+        "araç radyosu"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-23T21:23:27.033Z",
+      "checkedAt": "2026-12-24T18:04:03.367Z"
     }
   ]
 }
