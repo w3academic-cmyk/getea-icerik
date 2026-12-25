@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 290,
-  "publishedAt": "2026-12-24T18:04:03.367Z",
+  "revision": 291,
+  "publishedAt": "2026-12-25T18:04:39.643Z",
   "locale": "tr-TR",
   "sources": [
     {
@@ -37519,6 +37519,160 @@
       "spoiler": "none",
       "postedAt": "2026-12-23T21:23:27.033Z",
       "checkedAt": "2026-12-24T18:04:03.367Z"
+    },
+    {
+      "id": "x-h4nkick-vodka-devam",
+      "url": "https://x.com/h4nkick/status/2136300536270033323",
+      "author": "@h4nkick",
+      "network": "x",
+      "title": "Vodka PC portu geri döndü: Vodka Continued v1.0.2",
+      "summary": "Paylaşıma göre yeni bir geliştirici gayriresmî Vodka PC portunu v0.9.2'den devam ettiriyor. VRAM düzeltmeleri önce 12 GB kartlara göre ayarlı, 8 GB kartlar sıradaki hedef. Daha önce eski geliştiricinin projeyi bırakıp hesaplarını gizlediği paylaşılmıştı. Doğrulanmadı; gayriresmî porttur, bağlantı verilmez.",
+      "category": "Haber",
+      "tags": [
+        "vodka",
+        "PC port",
+        "gayriresmî",
+        "VRAM",
+        "v1.0.2",
+        "unofficial"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-25T03:18:33.048Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-texfunz2-sixm-marka",
+      "url": "https://x.com/ali_hld13/status/2136496032544596333",
+      "author": "@ali_hld13",
+      "network": "x",
+      "title": "Take-Two 'SixM' markasını tescil ettirmiş (iddia)",
+      "summary": "Paylaşıma göre Take-Two Interactive ABD ve Birleşik Krallık'ta 'SixM' markası için başvuru yaptı; paylaşan kişi bunu FiveM'in GTA 6 sürümü olarak yorumluyor. Başvurunun amacı resmî olarak açıklanmadı, yorum doğrulanmadı.",
+      "category": "Haber",
+      "tags": [
+        "SixM",
+        "FiveM",
+        "marka",
+        "trademark",
+        "Take-Two",
+        "çok oyunculu"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-25T16:15:22.992Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-sucumba-key-lento-noel",
+      "url": "https://x.com/SucumbaGames/status/2136202489829449907",
+      "author": "@SucumbaGames",
+      "network": "x",
+      "title": "Key Lento'da Noel süslemeli ev",
+      "summary": "Paylaşıma göre Key Lento'daki bir ev Noel için süslenmiş; evde kıyafetli bir köpek ve Noel ışıklı bir tekne de var.",
+      "category": "Easter Egg",
+      "tags": [
+        "Noel",
+        "Key Lento",
+        "christmas",
+        "ev",
+        "süsleme",
+        "easter egg"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-24T20:48:56.955Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-synthpotato-karakter-gecisi-fizik",
+      "url": "https://x.com/SynthPotato/status/2136193174972371000",
+      "author": "@SynthPotato",
+      "network": "x",
+      "title": "Araç iterken karakter değiştirme: araç fırlıyor",
+      "summary": "Paylaşıma göre araba iterken karakter değiştirme tuşu basılı tutulursa karakter arabayı aşırı güçle fırlatıyor. Paylaşan kişi bunu GTA 4'teki ünlü salıncak hatasına benzetiyor.",
+      "category": "Hata",
+      "tags": [
+        "fizik hatası",
+        "karakter değiştirme",
+        "araç",
+        "physics bug",
+        "glitch"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-24T20:11:56.120Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-theonlyposted-portal-gun-mod",
+      "url": "https://x.com/theonlyposted/status/2136280529645297990",
+      "author": "@theonlyposted",
+      "network": "x",
+      "title": "GTA 6'da Portal Gun modu çalışıyor",
+      "summary": "Paylaşıma göre bir modcu, gayriresmî PC sürümünde Portal Gun modunu çalıştırdı (video: Dreddsy). Resmî değildir; bağlantı verilmez.",
+      "category": "Topluluk",
+      "tags": [
+        "mod",
+        "Portal Gun",
+        "PC",
+        "modding"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-25T01:59:03.097Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-erdemfelan-istanbul-harita-modu",
+      "url": "https://x.com/erdemfelan/status/2136024143787155569",
+      "author": "@erdemfelan",
+      "network": "x",
+      "title": "Türk modcudan GTA 6'ya İstanbul haritası modu",
+      "summary": "Paylaşıma göre kullanıcı, gerçek harita verisi ve Street View görüntülerini referans alarak İstanbul'un bir bölümünü gayriresmî PC sürümüne ekledi; videonun yapay zekâ ile üretilmediğini, oyun içinden kaydedildiğini söylüyor. Bağlantı verilmez.",
+      "category": "Türkçe",
+      "tags": [
+        "İstanbul",
+        "harita modu",
+        "mod",
+        "Istanbul map mod",
+        "Türkçe"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-24T09:00:15.945Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-driftrespawn-los-santos-gta6",
+      "url": "https://x.com/playb0y4L/status/2136364411925197228",
+      "author": "@playb0y4L",
+      "network": "x",
+      "title": "Los Santos, GTA 6 motorunda çalışıyor (mod)",
+      "summary": "Paylaşıma göre GTA V'in Los Santos haritası gayriresmî PC sürümünde GTA 6 motoruna aktarıldı (video: DriftRespawn). Resmî değildir.",
+      "category": "Topluluk",
+      "tags": [
+        "Los Santos",
+        "GTA V",
+        "mod",
+        "PC",
+        "harita aktarımı"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-25T07:32:22.191Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
+    },
+    {
+      "id": "x-hbfnx-npc-24-saat-banka",
+      "url": "https://x.com/HB_FNX/status/2136045818868101600",
+      "author": "@HB_FNX",
+      "network": "x",
+      "title": "24 saat bankada bekleyen oyuncu: NPC'ler hiç kıpırdamadı (iddia)",
+      "summary": "Paylaşıma göre bir oyuncu 24 saat bir bankada bekleyip NPC'lerin yerinden oynamadığını gösterdi; paylaşan RDR 2 ile kıyaslıyor. Tek bir videoya dayanır, doğrulanmadı.",
+      "category": "Hata",
+      "tags": [
+        "NPC",
+        "açık dünya",
+        "RDR 2",
+        "banka",
+        "iddia"
+      ],
+      "spoiler": "none",
+      "postedAt": "2026-12-24T10:26:23.687Z",
+      "checkedAt": "2026-12-25T18:04:39.643Z"
     }
   ]
 }
